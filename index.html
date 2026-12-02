@@ -107,7 +107,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   <div class="page-title">Pipeline de adquisición</div>
   <div class="page-sub" id="pipeline-page-sub">Ene–Jun 2026 (cerrados) + Jul* en curso (día 16) · Fuente: AC base 16 jul 2026 · Aplicación válida = MQL o posterior (cumple requisitos mínimos) · Lead y Subscriber no cuentan como válidas</div>
   <div style="background:#FFF4E5;border-left:4px solid #EF9F27;border-radius:6px;padding:10px 14px;margin:.75rem 0 1rem;font-size:12px;color:#5A4210">
-    ⚠️ <b>Nota (26 nov 2026):</b> el pipeline mezcla fuentes. <b>Aplicantes y aprobados:</b> AC + HubSpot (deduplicado por correo) hasta el 3 de noviembre de 2026, cuando AC quedó <b>congelada</b>; desde el 4 de noviembre, solo HubSpot (hora de CDMX). <b>Trials y nuevos miembros de pago:</b> Stripe. Un nuevo miembro es quien hace su primer cobro exitoso y no tiene un contrato pagado previo con el mismo correo, teléfono o ID de Stripe; los que regresan se cuentan como reactivados. El CAC se calcula sobre nuevos miembros de pago. Se usa la cohorte de contactos creados desde ene 2026. Octubre ya está cerrado; noviembre es parcial (Stripe y HubSpot al 26 de noviembre; pagos hasta las 6:54 y suscripciones hasta las 10:12, hora de CDMX). Todas las fechas de Stripe se convirtieron a hora de CDMX, igual que las de HubSpot y AC. Ene–mar: AC aún no registraba el embudo completo (aplicantes menores que trials). El «Customer» de AC no cumple la definición de Cliente (primer pago tras la prueba): el 52% de los de septiembre nunca pagó.
+    ⚠️ <b>Nota (2 dic 2026):</b> el pipeline mezcla fuentes. <b>Aplicantes y aprobados:</b> AC + HubSpot (deduplicado por correo) hasta el 3 de noviembre de 2026, cuando AC quedó <b>congelada</b>; desde el 4 de noviembre, solo HubSpot (hora de CDMX). <b>Trials y nuevos miembros de pago:</b> Stripe. Un nuevo miembro es quien hace su primer cobro exitoso y no tiene un contrato pagado previo con el mismo correo, teléfono o ID de Stripe; los que regresan se cuentan como reactivados. El CAC se calcula sobre nuevos miembros de pago. Se usa la cohorte de contactos creados desde ene 2026. Noviembre ya está cerrado; diciembre es parcial (Stripe y HubSpot al 2 de diciembre; pagos hasta las 10:16 y suscripciones hasta las 7:38, hora de CDMX). Todas las fechas de Stripe se convirtieron a hora de CDMX, igual que las de HubSpot y AC. Ene–mar: AC aún no registraba el embudo completo (aplicantes menores que trials). El «Customer» de AC no cumple la definición de Cliente (primer pago tras la prueba): el 52% de los de septiembre nunca pagó.
   </div>
   <details style="margin:0 0 1rem;font-size:12px">
     <summary style="cursor:pointer;font-weight:600;padding:6px 0">Definición de cada etapa del ciclo de vida y cómo se mide</summary>
@@ -149,7 +149,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     <div class="card-title">Cohortes Trial → primer pago (Stripe)</div>
     <div class="card-sub">% de pruebas iniciadas que terminaron en un primer pago · mes de inicio de la prueba × mes del primer pago · fuente: Stripe</div>
     <div style="overflow-x:auto"><table class="tbl" id="cohort-tc-table"></table></div>
-    <div class="insight">Las cohortes de ene a mar convierten entre 82% y 92% de sus pruebas a un primer pago; desde abril bajan a entre 54% y 66%. Sep (54.4%) y oct (58.9%) todavía maduran.</div>
+    <div class="insight">Las cohortes de ene a mar convierten entre 82% y 92% de sus pruebas a un primer pago; desde abril bajan a entre 54% y 68%. Sep (56.2%), oct (68.2%) y nov (29.3%) todavía maduran.</div>
   </div>
   <div class="card">
     <div class="card-title">Tiempos de conversión — últimas 9 semanas</div>
@@ -205,15 +205,15 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   <div class="page-title">SQL pendientes de activación</div>
   <div class="page-sub" id="sql-page-sub">Personas aprobadas que aún no han iniciado su periodo de prueba · al 16 jul 2026 · Lead y Subscriber excluidos</div>
   <div class="kpi-grid">
-    <div class="kpi"><div class="kpi-label">Total SQL en pipeline</div><div class="kpi-val">1,766</div><div class="kpi-sub">Sin trial activado</div><span class="kpi-badge badge-yellow">Oportunidad inmediata</span></div>
-    <div class="kpi"><div class="kpi-label">Conversión esperada</div><div class="kpi-val">~481</div><div class="kpi-sub">1,766 × 41% CR trial histórico × 70% × 95%</div><span class="kpi-badge badge-blue">Si se activan</span></div>
+    <div class="kpi"><div class="kpi-label">Total SQL en pipeline</div><div class="kpi-val">1,787</div><div class="kpi-sub">Sin trial activado</div><span class="kpi-badge badge-yellow">Oportunidad inmediata</span></div>
+    <div class="kpi"><div class="kpi-label">Conversión esperada</div><div class="kpi-val">~487</div><div class="kpi-sub">1,787 × 41% CR trial histórico × 70% × 95%</div><span class="kpi-badge badge-blue">Si se activan</span></div>
     <div class="kpi"><div class="kpi-label">Ventana crítica</div><div class="kpi-val">2 días</div><div class="kpi-sub">Mediana SQL→Trial post-aprobación</div><span class="kpi-badge badge-red">Actuar en 48h</span></div>
   </div>
   <div class="card">
     <div class="card-title">SQL sin activar por mes de creación</div>
     <div class="card-sub">Días promedio en pipeline · customers esperados al ritmo histórico</div>
     <div style="overflow-x:auto"><table class="tbl" id="sql-backlog-table"></table></div>
-    <div class="insight">Feb (251d), Mar (240d) y Abr (214d) son los candidatos prioritarios de reactivación. Oct (40d) está en proceso normal. Se excluyen 87 SQL de AC que ya iniciaron prueba según Stripe.</div>
+    <div class="insight">Feb (257d), Mar (246d) y Abr (220d) son los candidatos prioritarios de reactivación. Oct (46d) ya pasó a prioridad alta y Nov (16d) está en proceso normal. Se excluyen 87 SQL de AC que ya iniciaron prueba según Stripe.</div>
   </div>
   <div class="card">
     <div class="card-title">Distribución por antigüedad en pipeline</div>
@@ -260,7 +260,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   </div>
   <div class="card">
     <div class="card-title">Contacto de personas en past due</div>
-    <div class="card-sub" id="pastdue-table-sub">Nombre, correo y teléfono · teléfono cruzado con la base de AC</div>
+    <div class="card-sub" id="pastdue-table-sub">Nombre, correo y teléfono · teléfono tomado de pagos, HubSpot, AC y clientes de Stripe</div>
     <div style="overflow-x:auto"><table class="tbl" id="pastdue-table"></table></div>
   </div>
 </section>
@@ -273,7 +273,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 
   <div class="card">
     <div class="card-title">Ingresos de membresía por mes — bruto, neto y nuevos miembros de pago</div>
-    <div class="card-sub" id="revmensual-card-sub">Ene 2025–Nov 2026* · barras: bruto = todos los pagos de membresía, neto = bruto − reembolsos · línea: primer pago válido de cada cliente ese mes · sin reembolsos nuevos desde el 4 sept 2026 (confirmado al 26 nov) · Nov 2026 es parcial (hasta el día 26)</div>
+    <div class="card-sub" id="revmensual-card-sub">Ene 2025–Nov 2026* · barras: bruto = todos los pagos de membresía, neto = bruto − reembolsos · línea: primer pago válido de cada cliente ese mes · un reembolso de membresía nuevo (Anual de $10,800 el 28 nov) · Dic 2026 es parcial (hasta el día 2)</div>
     <div class="chart-wrap" style="height:320px"><canvas id="revMensualChart"></canvas></div>
   </div>
   <div class="insight" id="revmensual-insight">
@@ -284,7 +284,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     mes <b>negativo</b> del año (neto -$56K) — ambas cosas pueden ser ciertas a la vez: entra más dinero bruto por
     renovaciones de la base grande, pero la pérdida por cancelación creció aún más rápido. Los reembolsos son
     consistentemente chicos frente al bruto (típicamente &lt;3%), incluyendo agosto ($1,900) y septiembre ($1,050) —
-    y no hay reembolsos nuevos desde el 4 de septiembre (confirmado al 26 de noviembre). Octubre cerró con $984K netos, 5% menos que septiembre ($1,035K).
+    y el único reembolso de membresía reciente es un Anual de contado de $10,800 el 28 de noviembre (devuelto menos de una hora después del cobro). Octubre cerró con $984K netos (5% menos que septiembre, $1,035K) y noviembre con $988K, casi igual a octubre.
   </div>
 
   <div style="background:#E8F5F0;border-left:4px solid #1D9E75;border-radius:6px;padding:12px 16px;margin-bottom:1.25rem;font-size:13px;color:#04342C;font-weight:600">
@@ -315,14 +315,14 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
   </div>
 
   <p style="font-size:12px;font-weight:500;color:var(--soma-gray);text-transform:uppercase;letter-spacing:.05em;margin:1.5rem 0 .75rem">¿Por qué cancelan? — motivo real (Stripe)</p>
-  <p style="font-size:11px;color:var(--soma-gray);margin:-.5rem 0 .75rem">Actualizado 26 nov 2026 — deduplicado (37 filas repetidas) y excluyendo 3 casos con tarjeta pendiente de actualizar por más de 15 días.</p>
+  <p style="font-size:11px;color:var(--soma-gray);margin:-.5rem 0 .75rem">Actualizado 2 dic 2026 — deduplicado y excluyendo los casos con tarjeta pendiente de actualizar por más de 15 días.</p>
   <div class="kpi-grid">
-    <div class="kpi"><div class="kpi-label">Cancelación pedida</div><div class="kpi-val" id="motivo-req-val">981</div><div class="kpi-sub" id="motivo-req-sub">59% · $965,460 MRR equiv. (Ene–Nov* 2026)</div><span class="kpi-badge badge-blue">Cliente o Concierge</span></div>
-    <div class="kpi"><div class="kpi-label">Tarjeta rechazada</div><div class="kpi-val" id="motivo-fail-val">686</div><div class="kpi-sub" id="motivo-fail-sub">41% · $672,560 MRR equiv. (Ene–Nov* 2026)</div><span class="kpi-badge badge-yellow">Stripe la dio de baja sola</span></div>
+    <div class="kpi"><div class="kpi-label">Cancelación pedida</div><div class="kpi-val" id="motivo-req-val">999</div><div class="kpi-sub" id="motivo-req-sub">59% · $982,880 MRR equiv. (Ene–Dic* 2026)</div><span class="kpi-badge badge-blue">Cliente o Concierge</span></div>
+    <div class="kpi"><div class="kpi-label">Tarjeta rechazada</div><div class="kpi-val" id="motivo-fail-val">698</div><div class="kpi-sub" id="motivo-fail-sub">41% · $684,250 MRR equiv. (Ene–Dic* 2026)</div><span class="kpi-badge badge-yellow">Stripe la dio de baja sola</span></div>
   </div>
   <div class="card">
     <div class="card-title">Motivo de cancelación por mes</div>
-    <div class="card-sub">Ene–Sep* 2026 · cancelación pedida vs. tarjeta rechazada, conteo de suscripciones</div>
+    <div class="card-sub">Ene–Dic* 2026 · cancelación pedida vs. tarjeta rechazada, conteo de suscripciones</div>
     <div class="chart-wrap" style="height:280px"><canvas id="motivoMesChart"></canvas></div>
   </div>
   <div class="insight" id="motivo-insight">
@@ -335,7 +335,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     tanto de cobro como de
     intención. En Contado, casi todo es cancelación pedida (esperable, no hay cobro recurrente que falle a medio plazo).
   </div>
-  <div style="background:#FFF4E5;border-left:4px solid #EF9F27;border-radius:6px;padding:10px 14px;margin:.75rem 0;font-size:12px;color:#5A4210">⚠️ <b>Nota (5 oct 2026):</b> estos conteos incluyen contratos que nunca llegaron a cobrar (casi todos, pruebas gratuitas canceladas). En 2026 son 868 de 1,667 cancelados (52%). En septiembre, de las 168 "cancelaciones pedidas", 107 eran pruebas sin ningún pago y 61 eran miembros que ya habían pagado; entre tarjeta rechazada, 42 de 56 ya habían pagado.</div>
+  <div style="background:#FFF4E5;border-left:4px solid #EF9F27;border-radius:6px;padding:10px 14px;margin:.75rem 0;font-size:12px;color:#5A4210">⚠️ <b>Nota (5 oct 2026):</b> estos conteos incluyen contratos que nunca llegaron a cobrar (casi todos, pruebas gratuitas canceladas). En 2026 son 880 de 1,697 cancelados (52%). En septiembre, de las 168 "cancelaciones pedidas", 107 eran pruebas sin ningún pago y 61 eran miembros que ya habían pagado; entre tarjeta rechazada, 42 de 56 ya habían pagado.</div>
 
   <p style="font-size:12px;font-weight:500;color:var(--soma-gray);text-transform:uppercase;letter-spacing:.05em;margin:1.5rem 0 .75rem">Cuotas — cancelación temprana vs. completó su plazo (dato real)</p>
   <div class="kpi-grid">
@@ -377,29 +377,29 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
     usando <code>Ended At</code> real en vez de inferencia por hueco de pago.
   </div>
   <div class="kpi-grid">
-    <div class="kpi"><div class="kpi-label">MRR perdido · veteranos (pre-2026)</div><div class="kpi-val" id="origen-vet-val">$573,740</div><div class="kpi-sub" id="origen-vet-sub">73% del MRR perdido por miembros que ya habían pagado (Ene–Nov*)</div><span class="kpi-badge badge-red">Erosión de base antigua</span></div>
-    <div class="kpi"><div class="kpi-label">MRR perdido · nuevos (2026)</div><div class="kpi-val" id="origen-new-val">$207,240</div><div class="kpi-sub" id="origen-new-sub">27% del MRR perdido por miembros que ya habían pagado (Ene–Nov*)</div><span class="kpi-badge badge-yellow">Crece con la base 2026</span></div>
+    <div class="kpi"><div class="kpi-label">MRR perdido · veteranos (pre-2026)</div><div class="kpi-val" id="origen-vet-val">$584,180</div><div class="kpi-sub" id="origen-vet-sub">73% del MRR perdido por miembros que ya habían pagado (Ene–Dic*)</div><span class="kpi-badge badge-red">Erosión de base antigua</span></div>
+    <div class="kpi"><div class="kpi-label">MRR perdido · nuevos (2026)</div><div class="kpi-val" id="origen-new-val">$214,270</div><div class="kpi-sub" id="origen-new-sub">27% del MRR perdido por miembros que ya habían pagado (Ene–Dic*)</div><span class="kpi-badge badge-yellow">Crece con la base 2026</span></div>
   </div>
   <div class="card">
     <div class="card-title">MRR perdido por mes, origen del cliente</div>
-    <div class="card-sub">Ene–Sep* 2026 · nuevo = primer pago en 2026 · veterano = primer pago antes de 2026 · fuente: Ended At real</div>
+    <div class="card-sub">Ene–Dic* 2026 · nuevo = primer pago en 2026 · veterano = primer pago antes de 2026 · fuente: Ended At real</div>
     <div class="chart-wrap" style="height:260px"><canvas id="origenMrrChart"></canvas></div>
   </div>
   <div class="insight" id="origen-insight">
     Entre los miembros que ya habían pagado, los veteranos (primer pago antes de 2026) son el 73% del MRR perdido y los nuevos (2026) el 27%, con los nuevos creciendo mes a mes ($0K en enero → $46K en septiembre, el pico hasta ahora).
   </div>
-  <div style="font-size:11px;color:var(--soma-gray);margin-top:.5rem">Nota: este split cubre solo los contratos que llegaron a cobrar al menos un pago. 868 de los 1,667 contratos cancelados en 2026 (52%) nunca cobraron — en su gran mayoría pruebas gratuitas canceladas antes de pagar — y no cuentan aquí porque no eran MRR de miembros. Por eso este total es menor que la "Pérdida" que reporta Stripe. Datos deduplicados y sin los 3 casos con tarjeta pendiente de actualizar por más de 15 días.</div>
+  <div style="font-size:11px;color:var(--soma-gray);margin-top:.5rem">Nota: este split cubre solo los contratos que llegaron a cobrar al menos un pago. 880 de los 1,697 contratos cancelados en 2026 (52%) nunca cobraron — en su gran mayoría pruebas gratuitas canceladas antes de pagar — y no cuentan aquí porque no eran MRR de miembros. Por eso este total es menor que la "Pérdida" que reporta Stripe. Datos deduplicados y sin los 3 casos con tarjeta pendiente de actualizar por más de 15 días.</div>
 </section>
 
 
 <!-- CALIDAD DE DATOS -->
 <section class="section" id="calidad-datos">
   <div class="page-title">Calidad de datos</div>
-  <div class="page-sub">Semáforo de fuentes, conciliaciones con Stripe y revisiones internas del dashboard · corte 26 nov 2026</div>
+  <div class="page-sub">Semáforo de fuentes, conciliaciones con Stripe y revisiones internas del dashboard · corte 2 dic 2026</div>
   <div class="kpi-grid" id="cd-kpis"></div>
   <div class="card">
     <div class="card-title">1. Frescura de las fuentes</div>
-    <div class="card-sub">Bien: hasta 7 días · Revisar: 8 a 14 · Atención: más de 14, medidos al 28 oct</div>
+    <div class="card-sub">Bien: hasta 7 días · Revisar: 8 a 14 · Atención: más de 14, medidos al 2 dic</div>
     <div style="overflow-x:auto"><table class="tbl" id="cd-fuentes"></table></div>
   </div>
   <div class="card">
@@ -516,20 +516,20 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 <!-- COMPARATIVA SEMANAL -->
 <section class="section" id="semanal">
   <div class="page-title">Comparativa semanal</div>
-  <div class="page-sub" id="semanal-page-sub">Últimas 9 semanas · Semana actual: S48 · Fuente: aplicantes AC (congelada al 3 nov) + HubSpot; trials y nuevos de pago Stripe</div>
+  <div class="page-sub" id="semanal-page-sub">Últimas 9 semanas · Semana actual: S49 · Fuente: aplicantes AC (congelada al 3 nov) + HubSpot; trials y nuevos de pago Stripe</div>
   <div class="kpi-grid">
-    <div class="kpi"><div class="kpi-label">Semana actual (S48)</div><div class="kpi-val">22</div><div class="kpi-sub">23–29 nov · en curso (4 días)</div><span class="kpi-badge badge-yellow">En curso</span></div>
+    <div class="kpi"><div class="kpi-label">Semana actual (S49)</div><div class="kpi-val">10</div><div class="kpi-sub">30 nov–6 dic · en curso (3 días)</div><span class="kpi-badge badge-yellow">En curso</span></div>
     <div class="kpi"><div class="kpi-label">Mejor semana — Aplic.</div><div class="kpi-val">S45</div><div class="kpi-sub">84 aplicantes · 2 nov</div><span class="kpi-badge badge-blue">Pico reciente</span></div>
-    <div class="kpi"><div class="kpi-label">Prom. aplic/sem</div><div class="kpi-val">67</div><div class="kpi-sub">Promedio S40–S47 (cerradas)</div><span class="kpi-badge badge-gray">Sems cerradas</span></div>
+    <div class="kpi"><div class="kpi-label">Prom. aplic/sem</div><div class="kpi-val">63</div><div class="kpi-sub">Promedio S41–S48 (cerradas)</div><span class="kpi-badge badge-gray">Sems cerradas</span></div>
   </div>
   <div class="card">
     <div class="card-title">Aplicantes, trials y nuevos de pago por semana</div>
-    <div class="card-sub" id="semanal-chart-sub">S40–S48 · últimas 9 semanas · S48 en curso</div>
+    <div class="card-sub" id="semanal-chart-sub">S41–S49 · últimas 9 semanas · S49 en curso</div>
     <div style="position:relative;height:240px"><canvas id="weeklyChart"></canvas></div>
   </div>
   <div class="card">
     <div class="card-title">Tabla detallada por semana</div>
-    <div class="card-sub">CR aprobación · Media días SQL→Trial · S48 en curso</div>
+    <div class="card-sub">CR aprobación · Media días SQL→Trial · S49 en curso</div>
     <div style="overflow-x:auto"><table class="tbl" id="weekly-table"></table></div>
   </div>
 </section>
@@ -554,10 +554,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 </script>
 <script>
 
-const EXTRA = {"lifecycle": {"cs": {"media": 5.6, "mediana": 2.0, "dist": [{"label": "Mismo día", "n": 334, "pct": 14.1}, {"label": "1–2 días", "n": 1119, "pct": 47.2}, {"label": "3–7 días", "n": 591, "pct": 24.9}, {"label": "8+ días", "n": 328, "pct": 13.8}]}, "st": {"media": 6.4, "mediana": 0.0, "dist": [{"label": "0–1 días", "n": 396, "pct": 55.8}, {"label": "2–7 días", "n": 138, "pct": 19.4}, {"label": "8–15 días", "n": 103, "pct": 14.5}, {"label": "16+ días", "n": 73, "pct": 10.3}]}, "tc": {"media": 21.2, "mediana": 15.0, "dist": [{"label": "0–7 días", "n": 35, "pct": 5.4}, {"label": "8–15 días", "n": 359, "pct": 55.8}, {"label": "16–30 días", "n": 223, "pct": 34.7}, {"label": "31+ días", "n": 26, "pct": 4.0}]}, "total_media": 33.2, "total_mediana": 17.0}, "weekly": [{"sem": 40, "fecha": "2026-09-28", "label": "28 Sep", "aplic": 76, "apro": 75, "cr_apro": 98.7, "trial": 33, "cust": 18, "media_st": 2.5, "en_curso": false}, {"sem": 41, "fecha": "2026-10-05", "label": "05 Oct", "aplic": 78, "apro": 76, "cr_apro": 97.4, "trial": 35, "cust": 15, "media_st": 6.6, "en_curso": false}, {"sem": 42, "fecha": "2026-10-12", "label": "12 Oct", "aplic": 75, "apro": 75, "cr_apro": 100.0, "trial": 26, "cust": 10, "media_st": 3.8, "en_curso": false}, {"sem": 43, "fecha": "2026-10-19", "label": "19 Oct", "aplic": 49, "apro": 49, "cr_apro": 100.0, "trial": 32, "cust": 15, "media_st": 3.5, "en_curso": false}, {"sem": 44, "fecha": "2026-10-26", "label": "26 Oct", "aplic": 62, "apro": 62, "cr_apro": 100.0, "trial": 23, "cust": 14, "media_st": 5.0, "en_curso": false}, {"sem": 45, "fecha": "2026-11-02", "label": "02 Nov", "aplic": 84, "apro": 84, "cr_apro": 100.0, "trial": 38, "cust": 13, "media_st": 0.0, "en_curso": false}, {"sem": 46, "fecha": "2026-11-09", "label": "09 Nov", "aplic": 50, "apro": 50, "cr_apro": 100.0, "trial": 29, "cust": 19, "media_st": 0.0, "en_curso": false}, {"sem": 47, "fecha": "2026-11-16", "label": "16 Nov", "aplic": 61, "apro": 61, "cr_apro": 100.0, "trial": 22, "cust": 13, "media_st": 0.0, "en_curso": false}, {"sem": 48, "fecha": "2026-11-23", "label": "23 Nov", "aplic": 22, "apro": 17, "cr_apro": 77.3, "trial": 13, "cust": 4, "media_st": 0.0, "en_curso": true}]};
-const DATA  = {"updated": "26 nov 2026", "pipeline": [{"mes": "Ene", "aplic": 35, "apro": 35, "cr_apro": 100.0, "trial": 80, "cr_trial": 228.6, "cust": 40, "cr_conv": 50.0, "cac": 511, "inv": 20430, "aplic_tot": 35}, {"mes": "Feb", "aplic": 97, "apro": 97, "cr_apro": 100.0, "trial": 71, "cr_trial": 73.2, "cust": 52, "cr_conv": 73.2, "cac": 1960, "inv": 101907, "aplic_tot": 98}, {"mes": "Mar", "aplic": 279, "apro": 253, "cr_apro": 90.7, "trial": 81, "cr_trial": 32.0, "cust": 50, "cr_conv": 61.7, "cac": 2357, "inv": 117863, "aplic_tot": 279}, {"mes": "Abr", "aplic": 249, "apro": 248, "cr_apro": 99.6, "trial": 122, "cr_trial": 49.2, "cust": 49, "cr_conv": 40.2, "cac": 2309, "inv": 113139, "aplic_tot": 250}, {"mes": "May", "aplic": 296, "apro": 292, "cr_apro": 98.6, "trial": 207, "cr_trial": 70.9, "cust": 64, "cr_conv": 30.9, "cac": 1712, "inv": 109596, "aplic_tot": 390}, {"mes": "Jun", "aplic": 399, "apro": 392, "cr_apro": 98.2, "trial": 165, "cr_trial": 42.1, "cust": 93, "cr_conv": 56.4, "cac": 1210, "inv": 112516, "aplic_tot": 412}, {"mes": "Jul", "aplic": 349, "apro": 342, "cr_apro": 98.0, "trial": 179, "cr_trial": 52.3, "cust": 80, "cr_conv": 44.7, "cac": 1296, "inv": 103683, "aplic_tot": 573}, {"mes": "Ago", "aplic": 364, "apro": 363, "cr_apro": 99.7, "trial": 180, "cr_trial": 49.6, "cust": 89, "cr_conv": 49.4, "cac": 1149, "inv": 102243, "aplic_tot": 376}, {"mes": "Sep", "aplic": 304, "apro": 303, "cr_apro": 99.7, "trial": 160, "cr_trial": 52.8, "cust": 77, "cr_conv": 48.1, "cac": 1286, "inv": 98985, "aplic_tot": 308}, {"mes": "Oct", "aplic": 302, "apro": 301, "cr_apro": 99.7, "trial": 129, "cr_trial": 42.9, "cust": 63, "cr_conv": 48.8, "cac": 1516, "inv": 95531, "aplic_tot": 309}, {"mes": "Nov*", "aplic": 228, "apro": 223, "cr_apro": 97.8, "trial": 108, "cr_trial": 48.4, "cust": 49, "cr_conv": 45.4, "cac": 1606, "inv": 78691, "parcial": true, "aplic_tot": 233}], "cohort": [{"cohort": "Ene", "total_apro": 35, "t1": 1, "p1": 2.9, "t2": 4, "p2": 11.4, "t3": 3, "p3": 8.6, "t4": 2, "p4": 5.7, "t5": 1, "p5": 2.9, "t6": 1, "p6": 2.9, "t7": 0, "p7": 0.0, "t8": 1, "p8": 2.9, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 37.1}, {"cohort": "Feb", "total_apro": 97, "t1": 0, "p1": 0.0, "t2": 17, "p2": 17.5, "t3": 22, "p3": 22.7, "t4": 1, "p4": 1.0, "t5": 7, "p5": 7.2, "t6": 0, "p6": 0.0, "t7": 2, "p7": 2.1, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 50.5}, {"cohort": "Mar", "total_apro": 253, "t1": 1, "p1": 0.4, "t2": 0, "p2": 0.0, "t3": 35, "p3": 13.8, "t4": 38, "p4": 15.0, "t5": 16, "p5": 6.3, "t6": 1, "p6": 0.4, "t7": 2, "p7": 0.8, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 36.8}, {"cohort": "Abr", "total_apro": 248, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 59, "p4": 23.8, "t5": 41, "p5": 16.5, "t6": 1, "p6": 0.4, "t7": 6, "p7": 2.4, "t8": 1, "p8": 0.4, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 43.5}, {"cohort": "May", "total_apro": 292, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 99, "p5": 33.9, "t6": 25, "p6": 8.6, "t7": 2, "p7": 0.7, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 43.2}, {"cohort": "Jun", "total_apro": 392, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 71, "p6": 18.1, "t7": 17, "p7": 4.3, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 22.4}, {"cohort": "Jul", "total_apro": 345, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 84, "p7": 24.3, "t8": 9, "p8": 2.6, "t9": 3, "p9": 0.9, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 27.8}, {"cohort": "Ago", "total_apro": 365, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 82, "p8": 22.5, "t9": 18, "p9": 4.9, "t10": 1, "p10": 0.3, "t11": 0, "p11": 0.0, "cr_acum": 27.7},
-{"cohort": "Sep", "total_apro": 303, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 74, "p9": 24.4, "t10": 5, "p10": 1.7, "t11": 0, "p11": 0.0, "cr_acum": 26.1},
-{"cohort": "Oct", "total_apro": 301, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 50, "p10": 16.6, "t11": 10, "p11": 3.3, "cr_acum": 19.9}, {"cohort": "Nov", "total_apro": 223, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 44, "p11": 19.7, "cr_acum": 19.7}], "weekly": [{"sem": 40, "fecha": "2026-09-28", "lunes_label": "28 Sep", "n_apro": 75, "n_conv": 33, "pct_act": 44.0, "media_cs": 3.8, "media_st": 2.5, "med_st": null, "media_tc": 35.5, "en_curso": false}, {"sem": 41, "fecha": "2026-10-05", "lunes_label": "05 Oct", "n_apro": 76, "n_conv": 35, "pct_act": 46.1, "media_cs": 0.9, "media_st": 6.6, "med_st": null, "media_tc": 17.1, "en_curso": false}, {"sem": 42, "fecha": "2026-10-12", "lunes_label": "12 Oct", "n_apro": 75, "n_conv": 26, "pct_act": 34.7, "media_cs": 12.6, "media_st": 3.8, "med_st": null, "media_tc": 18.5, "en_curso": false}, {"sem": 43, "fecha": "2026-10-19", "lunes_label": "19 Oct", "n_apro": 49, "n_conv": 32, "pct_act": 65.3, "media_cs": 1.9, "media_st": 3.5, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 44, "fecha": "2026-10-26", "lunes_label": "26 Oct", "n_apro": 62, "n_conv": 23, "pct_act": 37.1, "media_cs": 10.1, "media_st": 5.0, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 45, "fecha": "2026-11-02", "lunes_label": "02 Nov", "n_apro": 84, "n_conv": 38, "pct_act": 45.2, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 46, "fecha": "2026-11-09", "lunes_label": "09 Nov", "n_apro": 50, "n_conv": 29, "pct_act": 58.0, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 47, "fecha": "2026-11-16", "lunes_label": "16 Nov", "n_apro": 61, "n_conv": 22, "pct_act": 36.1, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 48, "fecha": "2026-11-23", "lunes_label": "23 Nov", "n_apro": 17, "n_conv": 13, "pct_act": 76.5, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": true}], "sql_backlog": [{"mes": "Feb", "aplic": 103, "sql": 35, "pct_aplic": 34.0, "avg_dias": 251, "esperados": 10}, {"mes": "Mar", "aplic": 255, "sql": 155, "pct_aplic": 60.8, "avg_dias": 240, "esperados": 42}, {"mes": "Abr", "aplic": 250, "sql": 128, "pct_aplic": 51.2, "avg_dias": 214, "esperados": 35}, {"mes": "May", "aplic": 299, "sql": 146, "pct_aplic": 48.8, "avg_dias": 185, "esperados": 40}, {"mes": "Jun", "aplic": 393, "sql": 268, "pct_aplic": 68.2, "avg_dias": 158, "esperados": 73}, {"mes": "Jul", "aplic": 345, "sql": 217, "pct_aplic": 62.9, "avg_dias": 131, "esperados": 59}, {"mes": "Ago", "aplic": 365, "sql": 222, "pct_aplic": 60.8, "avg_dias": 97, "esperados": 61}, {"mes": "Sep", "aplic": 304, "sql": 192, "pct_aplic": 63.2, "avg_dias": 68, "esperados": 52}, {"mes": "Oct", "aplic": 302, "sql": 224, "pct_aplic": 74.2, "avg_dias": 40, "esperados": 61}, {"mes": "Nov", "aplic": 228, "sql": 179, "pct_aplic": 78.5, "avg_dias": 12, "esperados": 49}], "cohort_tc": [{"cohort": "Ene", "total_trial": 80, "t1": 21, "p1": 26.2, "t2": 51, "p2": 63.7, "t3": 2, "p3": 2.5, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 92.5}, {"cohort": "Feb", "total_trial": 71, "t1": 0, "p1": 0.0, "t2": 10, "p2": 14.1, "t3": 48, "p3": 67.6, "t4": 3, "p4": 4.2, "t5": 0, "p5": 0.0, "t6": 1, "p6": 1.4, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 87.3}, {"cohort": "Mar", "total_trial": 81, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 13, "p3": 16.0, "t4": 44, "p4": 54.3, "t5": 5, "p5": 6.2, "t6": 1, "p6": 1.2, "t7": 2, "p7": 2.5, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 1, "p10": 1.2, "t11": 0, "p11": 0.0, "cr_acum": 81.5}, {"cohort": "Abr", "total_trial": 122, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 14, "p4": 11.5, "t5": 57, "p5": 46.7, "t6": 7, "p6": 5.7, "t7": 1, "p7": 0.8, "t8": 0, "p8": 0.0, "t9": 1, "p9": 0.8, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 65.6}, {"cohort": "May", "total_trial": 207, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 7, "p5": 3.4, "t6": 91, "p6": 44.0, "t7": 20, "p7": 9.7, "t8": 5, "p8": 2.4, "t9": 0, "p9": 0.0, "t10": 1, "p10": 0.5, "t11": 1, "p11": 0.5, "cr_acum": 60.4}, {"cohort": "Jun", "total_trial": 165, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 6, "p6": 3.6, "t7": 71, "p7": 43.0, "t8": 9, "p8": 5.5, "t9": 2, "p9": 1.2, "t10": 1, "p10": 0.6, "t11": 1, "p11": 0.6, "cr_acum": 54.5}, {"cohort": "Jul", "total_trial": 179, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 10, "p7": 5.6, "t8": 85, "p8": 47.5, "t9": 10, "p9": 5.6, "t10": 4, "p10": 2.2, "t11": 3, "p11": 1.7, "cr_acum": 62.6}, {"cohort": "Ago", "total_trial": 180, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 28, "p8": 15.6, "t9": 71, "p9": 39.4, "t10": 4, "p10": 2.2, "t11": 2, "p11": 1.1, "cr_acum": 58.3}, {"cohort": "Sep", "total_trial": 160, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 23, "p9": 14.4, "t10": 55, "p10": 34.4, "t11": 9, "p11": 5.6, "cr_acum": 54.4}, {"cohort": "Oct", "total_trial": 129, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 32, "p10": 24.8, "t11": 44, "p11": 34.1, "cr_acum": 58.9}, {"cohort": "Nov", "total_trial": 108, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 23, "p11": 21.3, "cr_acum": 21.3}], "utms_source": [{"source": "ig", "aplic": 572, "trial": 149, "cust": 120, "cr_trial": 26.0, "cr": 21.0}, {"source": "fb", "aplic": 171, "trial": 49, "cust": 35, "cr_trial": 28.7, "cr": 20.5}, {"source": "tiktok", "aplic": 66, "trial": 22, "cust": 20, "cr_trial": 33.3, "cr": 30.3}, {"source": "influencer", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"source": "activecampaign", "aplic": 4, "trial": 4, "cust": 3, "cr_trial": 100.0, "cr": 75.0}], "utms_medium": [{"medium": "paid", "aplic": 787, "trial": 205, "cust": 162, "cr_trial": 26.0, "cr": 20.6}, {"medium": "social", "aplic": 37, "trial": 17, "cust": 14, "cr_trial": 45.9, "cr": 37.8}, {"medium": "organic", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"medium": "email", "aplic": 4, "trial": 4, "cust": 3, "cr_trial": 100.0, "cr": 75.0}], "utms_campaign": [{"name": "RO_MX_LEA_PRO_MembresíaSOMA+", "aplic": 23, "trial": 9, "cust": 9, "cr_trial": 39.1, "cr": 39.1}, {"name": "RO_MX_VID_BRA_VideoViews", "aplic": 15, "trial": 5, "cust": 5, "cr_trial": 33.3, "cr": 33.3}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía", "aplic": 176, "trial": 61, "cust": 53, "cr_trial": 34.7, "cr": 30.1}, {"name": "MX_MF_35-65_FBIG_INT_lujos", "aplic": 18, "trial": 5, "cust": 5, "cr_trial": 27.8, "cr": 27.8}, {"name": "RO_MX_LEA_PRO_MembresíaSOMA+ INFLUENCER", "aplic": 102, "trial": 25, "cust": 24, "cr_trial": 24.5, "cr": 23.5}, {"name": "MX_MF_28-65_FBIG_INT_ocio_FormPreRegistroCompleto", "aplic": 16, "trial": 5, "cust": 3, "cr_trial": 31.2, "cr": 18.8}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía · LAL_BaseSoma", "aplic": 36, "trial": 6, "cust": 4, "cr_trial": 16.7, "cr": 11.1}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía · INT_BRANDING", "aplic": 47, "trial": 13, "cust": 5, "cr_trial": 27.7, "cr": 10.6}, {"name": "RO_MX_LEA_PRO_MembresíaSOMA+ INFLUENCER · Open Advantage", "aplic": 172, "trial": 23, "cust": 13, "cr_trial": 13.4, "cr": 7.6}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía · INT_ocio", "aplic": 44, "trial": 7, "cust": 3, "cr_trial": 15.9, "cr": 6.8}], "utms_content": [{"name": "PRO_IMG_WEB_estatica 27ENE", "aplic": 6, "trial": 6, "cust": 6, "cr_trial": 100.0, "cr": 100.0}, {"name": "PRO_VID_WEB_Coche llegando", "aplic": 9, "trial": 6, "cust": 5, "cr_trial": 66.7, "cr": 55.6}, {"name": "MX_MF_25-55_TIKTOK_INT_Creadores", "aplic": 5, "trial": 3, "cust": 3, "cr_trial": 60.0, "cr": 60.0}, {"name": "PRO_CAR_WEB_2x1Boliche", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"name": "BRA_IMG_WEB_CINE", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"name": "{{ad name}}", "aplic": 18, "trial": 8, "cust": 8, "cr_trial": 44.4, "cr": 44.4}, {"name": "PRO_VID_WEB_Eduardo Olvera", "aplic": 30, "trial": 13, "cust": 13, "cr_trial": 43.3, "cr": 43.3}, {"name": "link_in_bio", "aplic": 37, "trial": 17, "cust": 14, "cr_trial": 45.9, "cr": 37.8}, {"name": "PRO_VID_WEB_MonicaCervantes", "aplic": 11, "trial": 4, "cust": 4, "cr_trial": 36.4, "cr": 36.4}, {"name": "PRO_VID_WEB_LuisCarlos", "aplic": 14, "trial": 5, "cust": 5, "cr_trial": 35.7, "cr": 35.7}, {"name": "romantizando_soma", "aplic": 15, "trial": 5, "cust": 5, "cr_trial": 33.3, "cr": 33.3}, {"name": "PRO_VID_WEB_YAEL_v2", "aplic": 12, "trial": 3, "cust": 3, "cr_trial": 25.0, "cr": 25.0}, {"name": "PRO_CAR_WEB_Valet", "aplic": 20, "trial": 5, "cust": 5, "cr_trial": 25.0, "cr": 25.0}], "mrr_real": [443330, 458550, 507380, 531540, 589760, 645660], "mrr_movement": [{"mes": "Ene", "nuevo": 37940, "reac": 62420, "expan": 5690, "perdida": -70010, "contrac": -4880, "neto": 31160, "cierre": 443330}, {"mes": "Feb", "nuevo": 54290, "reac": 43250, "expan": 2850, "perdida": -81070, "contrac": -4100, "neto": 15220, "cierre": 458550}, {"mes": "Mar", "nuevo": 59190, "reac": 60740, "expan": 950, "perdida": -71060, "contrac": -990, "neto": 48830, "cierre": 507380}, {"mes": "Abr", "nuevo": 80930, "reac": 55300, "expan": 2990, "perdida": -112010, "contrac": -3050, "neto": 24160, "cierre": 531540}, {"mes": "May", "nuevo": 126718, "reac": 52460, "expan": 950, "perdida": -120918, "contrac": -990, "neto": 58220, "cierre": 589760}, {"mes": "Jun", "nuevo": 167440, "reac": 71100, "expan": 3800, "perdida": -182540, "contrac": -3900, "neto": 55900, "cierre": 645660}], "trial_types": [{"tipo": "30 días", "n": 454, "cr": 82.4, "sin_tarjeta": 0}, {"tipo": "15 días", "n": 586, "cr": 35.7, "sin_tarjeta": 82}, {"tipo": "Otra duración", "n": 90, "cr": 96.7, "sin_tarjeta": 0, "otra": true}], "trial_types_corte": "26 nov 2026", "kpis": {"mrr": 645660, "customers_activos": 352, "cac_jun": 804, "backlog": 70, "ratio_entrada": 1.37, "cr_apro": 96.7, "total_aplic": 1226, "total_cust": 430}, "pend_may": 29, "pend_jun": 45};
+const EXTRA = {"lifecycle": {"cs": {"media": 5.6, "mediana": 2.0, "dist": [{"label": "Mismo día", "n": 334, "pct": 14.1}, {"label": "1–2 días", "n": 1119, "pct": 47.2}, {"label": "3–7 días", "n": 591, "pct": 24.9}, {"label": "8+ días", "n": 328, "pct": 13.8}]}, "st": {"media": 6.4, "mediana": 0.0, "dist": [{"label": "0–1 días", "n": 396, "pct": 55.8}, {"label": "2–7 días", "n": 138, "pct": 19.4}, {"label": "8–15 días", "n": 103, "pct": 14.5}, {"label": "16+ días", "n": 73, "pct": 10.3}]}, "tc": {"media": 21.2, "mediana": 15.0, "dist": [{"label": "0–7 días", "n": 35, "pct": 5.4}, {"label": "8–15 días", "n": 359, "pct": 55.8}, {"label": "16–30 días", "n": 223, "pct": 34.7}, {"label": "31+ días", "n": 26, "pct": 4.0}]}, "total_media": 33.2, "total_mediana": 17.0}, "weekly": [{"sem": 41, "fecha": "2026-10-05", "label": "05 Oct", "aplic": 78, "apro": 76, "cr_apro": 97.4, "trial": 35, "cust": 15, "media_st": 6.6, "en_curso": false}, {"sem": 42, "fecha": "2026-10-12", "label": "12 Oct", "aplic": 75, "apro": 75, "cr_apro": 100.0, "trial": 26, "cust": 10, "media_st": 3.8, "en_curso": false}, {"sem": 43, "fecha": "2026-10-19", "label": "19 Oct", "aplic": 49, "apro": 49, "cr_apro": 100.0, "trial": 32, "cust": 15, "media_st": 3.5, "en_curso": false}, {"sem": 44, "fecha": "2026-10-26", "label": "26 Oct", "aplic": 62, "apro": 62, "cr_apro": 100.0, "trial": 23, "cust": 14, "media_st": 5.0, "en_curso": false}, {"sem": 45, "fecha": "2026-11-02", "label": "02 Nov", "aplic": 84, "apro": 84, "cr_apro": 100.0, "trial": 38, "cust": 13, "media_st": 0.0, "en_curso": false}, {"sem": 46, "fecha": "2026-11-09", "label": "09 Nov", "aplic": 50, "apro": 50, "cr_apro": 100.0, "trial": 28, "cust": 19, "media_st": 0.0, "en_curso": false}, {"sem": 47, "fecha": "2026-11-16", "label": "16 Nov", "aplic": 61, "apro": 61, "cr_apro": 100.0, "trial": 21, "cust": 13, "media_st": 0.0, "en_curso": false}, {"sem": 48, "fecha": "2026-11-23", "label": "23 Nov", "aplic": 44, "apro": 44, "cr_apro": 100.0, "trial": 23, "cust": 9, "media_st": 0.0, "en_curso": false}, {"sem": 49, "fecha": "2026-11-30", "label": "30 Nov", "aplic": 10, "apro": 4, "cr_apro": 40.0, "trial": 8, "cust": 4, "media_st": 0.0, "en_curso": true}]};
+const DATA  = {"updated": "2 dic 2026", "pipeline": [{"mes": "Ene", "aplic": 35, "apro": 35, "cr_apro": 100.0, "trial": 80, "cr_trial": 228.6, "cust": 40, "cr_conv": 50.0, "cac": 511, "inv": 20430, "aplic_tot": 35}, {"mes": "Feb", "aplic": 97, "apro": 97, "cr_apro": 100.0, "trial": 71, "cr_trial": 73.2, "cust": 52, "cr_conv": 73.2, "cac": 1960, "inv": 101907, "aplic_tot": 98}, {"mes": "Mar", "aplic": 279, "apro": 253, "cr_apro": 90.7, "trial": 81, "cr_trial": 32.0, "cust": 50, "cr_conv": 61.7, "cac": 2357, "inv": 117863, "aplic_tot": 279}, {"mes": "Abr", "aplic": 249, "apro": 248, "cr_apro": 99.6, "trial": 122, "cr_trial": 49.2, "cust": 49, "cr_conv": 40.2, "cac": 2309, "inv": 113139, "aplic_tot": 250}, {"mes": "May", "aplic": 296, "apro": 292, "cr_apro": 98.6, "trial": 207, "cr_trial": 70.9, "cust": 64, "cr_conv": 30.9, "cac": 1712, "inv": 109596, "aplic_tot": 390}, {"mes": "Jun", "aplic": 399, "apro": 392, "cr_apro": 98.2, "trial": 165, "cr_trial": 42.1, "cust": 93, "cr_conv": 56.4, "cac": 1210, "inv": 112516, "aplic_tot": 412}, {"mes": "Jul", "aplic": 349, "apro": 342, "cr_apro": 98.0, "trial": 179, "cr_trial": 52.3, "cust": 80, "cr_conv": 44.7, "cac": 1296, "inv": 103683, "aplic_tot": 573}, {"mes": "Ago", "aplic": 364, "apro": 363, "cr_apro": 99.7, "trial": 180, "cr_trial": 49.6, "cust": 89, "cr_conv": 49.4, "cac": 1149, "inv": 102243, "aplic_tot": 376}, {"mes": "Sep", "aplic": 304, "apro": 303, "cr_apro": 99.7, "trial": 160, "cr_trial": 52.8, "cust": 77, "cr_conv": 48.1, "cac": 1286, "inv": 98985, "aplic_tot": 308}, {"mes": "Oct", "aplic": 302, "apro": 301, "cr_apro": 99.7, "trial": 129, "cr_trial": 42.9, "cust": 63, "cr_conv": 48.8, "cac": 1516, "inv": 95531, "aplic_tot": 309}, {"mes": "Nov", "aplic": 252, "apro": 252, "cr_apro": 100.0, "trial": 123, "cr_trial": 48.8, "cust": 57, "cr_conv": 46.3, "cac": 1751, "inv": 99784, "aplic_tot": 256}, {"mes": "Dic*", "aplic": 8, "apro": 2, "cr_apro": 25.0, "trial": 1, "cr_trial": 50.0, "cust": 1, "cr_conv": 100.0, "cac": 0, "inv": 0, "parcial": true, "aplic_tot": 8}], "cohort": [{"cohort": "Ene", "total_apro": 35, "t1": 1, "p1": 2.9, "t2": 4, "p2": 11.4, "t3": 3, "p3": 8.6, "t4": 2, "p4": 5.7, "t5": 1, "p5": 2.9, "t6": 1, "p6": 2.9, "t7": 0, "p7": 0.0, "t8": 1, "p8": 2.9, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 37.1, "t12": 0, "p12": 0.0}, {"cohort": "Feb", "total_apro": 97, "t1": 0, "p1": 0.0, "t2": 17, "p2": 17.5, "t3": 22, "p3": 22.7, "t4": 1, "p4": 1.0, "t5": 7, "p5": 7.2, "t6": 0, "p6": 0.0, "t7": 2, "p7": 2.1, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 50.5, "t12": 0, "p12": 0.0}, {"cohort": "Mar", "total_apro": 253, "t1": 1, "p1": 0.4, "t2": 0, "p2": 0.0, "t3": 35, "p3": 13.8, "t4": 38, "p4": 15.0, "t5": 16, "p5": 6.3, "t6": 1, "p6": 0.4, "t7": 2, "p7": 0.8, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 36.8, "t12": 0, "p12": 0.0}, {"cohort": "Abr", "total_apro": 248, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 59, "p4": 23.8, "t5": 41, "p5": 16.5, "t6": 1, "p6": 0.4, "t7": 6, "p7": 2.4, "t8": 1, "p8": 0.4, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 43.5, "t12": 0, "p12": 0.0}, {"cohort": "May", "total_apro": 292, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 99, "p5": 33.9, "t6": 25, "p6": 8.6, "t7": 2, "p7": 0.7, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 43.2, "t12": 0, "p12": 0.0}, {"cohort": "Jun", "total_apro": 392, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 71, "p6": 18.1, "t7": 17, "p7": 4.3, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "cr_acum": 22.4, "t12": 0, "p12": 0.0}, {"cohort": "Jul", "total_apro": 345, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 84, "p7": 24.3, "t8": 9, "p8": 2.6, "t9": 3, "p9": 0.9, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 27.8, "t12": 0, "p12": 0.0}, {"cohort": "Ago", "total_apro": 365, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 82, "p8": 22.5, "t9": 18, "p9": 4.9, "t10": 1, "p10": 0.3, "t11": 0, "p11": 0.0, "cr_acum": 27.7, "t12": 0, "p12": 0.0}, {"cohort": "Sep", "total_apro": 303, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 74, "p9": 24.4, "t10": 5, "p10": 1.7, "t11": 0, "p11": 0.0, "cr_acum": 26.1, "t12": 0, "p12": 0.0}, {"cohort": "Oct", "total_apro": 301, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 50, "p10": 16.6, "t11": 10, "p11": 3.3, "cr_acum": 19.9, "t12": 0, "p12": 0.0}, {"cohort": "Nov", "total_apro": 252, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 53, "p11": 21.0, "cr_acum": 21.4, "t12": 1, "p12": 0.4}, {"cohort": "Dic", "total_apro": 2, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "t12": 0, "p12": 0.0, "cr_acum": 0.0}], "weekly": [{"sem": 41, "fecha": "2026-10-05", "lunes_label": "05 Oct", "n_apro": 76, "n_conv": 35, "pct_act": 46.1, "media_cs": 0.9, "media_st": 6.6, "med_st": null, "media_tc": 17.1, "en_curso": false}, {"sem": 42, "fecha": "2026-10-12", "lunes_label": "12 Oct", "n_apro": 75, "n_conv": 26, "pct_act": 34.7, "media_cs": 12.6, "media_st": 3.8, "med_st": null, "media_tc": 18.5, "en_curso": false}, {"sem": 43, "fecha": "2026-10-19", "lunes_label": "19 Oct", "n_apro": 49, "n_conv": 32, "pct_act": 65.3, "media_cs": 1.9, "media_st": 3.5, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 44, "fecha": "2026-10-26", "lunes_label": "26 Oct", "n_apro": 62, "n_conv": 23, "pct_act": 37.1, "media_cs": 10.1, "media_st": 5.0, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 45, "fecha": "2026-11-02", "lunes_label": "02 Nov", "n_apro": 84, "n_conv": 38, "pct_act": 45.2, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 46, "fecha": "2026-11-09", "lunes_label": "09 Nov", "n_apro": 50, "n_conv": 28, "pct_act": 56.0, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 47, "fecha": "2026-11-16", "lunes_label": "16 Nov", "n_apro": 61, "n_conv": 21, "pct_act": 34.4, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 48, "fecha": "2026-11-23", "lunes_label": "23 Nov", "n_apro": 44, "n_conv": 23, "pct_act": 52.3, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": false}, {"sem": 49, "fecha": "2026-11-30", "lunes_label": "30 Nov", "n_apro": 4, "n_conv": 8, "pct_act": 200.0, "media_cs": null, "media_st": null, "med_st": null, "media_tc": null, "en_curso": true}], "sql_backlog": [{"mes": "Feb", "aplic": 103, "sql": 35, "pct_aplic": 34.0, "avg_dias": 257, "esperados": 10}, {"mes": "Mar", "aplic": 255, "sql": 155, "pct_aplic": 60.8, "avg_dias": 246, "esperados": 42}, {"mes": "Abr", "aplic": 250, "sql": 128, "pct_aplic": 51.2, "avg_dias": 220, "esperados": 35}, {"mes": "May", "aplic": 299, "sql": 146, "pct_aplic": 48.8, "avg_dias": 191, "esperados": 40}, {"mes": "Jun", "aplic": 393, "sql": 268, "pct_aplic": 68.2, "avg_dias": 164, "esperados": 73}, {"mes": "Jul", "aplic": 345, "sql": 217, "pct_aplic": 62.9, "avg_dias": 137, "esperados": 59}, {"mes": "Ago", "aplic": 365, "sql": 222, "pct_aplic": 60.8, "avg_dias": 103, "esperados": 61}, {"mes": "Sep", "aplic": 304, "sql": 192, "pct_aplic": 63.2, "avg_dias": 74, "esperados": 52}, {"mes": "Oct", "aplic": 302, "sql": 224, "pct_aplic": 74.2, "avg_dias": 46, "esperados": 61}, {"mes": "Nov", "aplic": 252, "sql": 198, "pct_aplic": 78.6, "avg_dias": 16, "esperados": 57}, {"mes": "Dic", "aplic": 8, "sql": 2, "pct_aplic": 25.0, "avg_dias": 0, "esperados": 1}], "cohort_tc": [{"cohort": "Ene", "total_trial": 80, "t1": 21, "p1": 26.2, "t2": 51, "p2": 63.7, "t3": 2, "p3": 2.5, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 92.5, "t12": 0, "p12": 0.0}, {"cohort": "Feb", "total_trial": 71, "t1": 0, "p1": 0.0, "t2": 10, "p2": 14.1, "t3": 48, "p3": 67.6, "t4": 3, "p4": 4.2, "t5": 0, "p5": 0.0, "t6": 1, "p6": 1.4, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 87.3, "t12": 0, "p12": 0.0}, {"cohort": "Mar", "total_trial": 81, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 13, "p3": 16.0, "t4": 44, "p4": 54.3, "t5": 5, "p5": 6.2, "t6": 1, "p6": 1.2, "t7": 2, "p7": 2.5, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 1, "p10": 1.2, "t11": 0, "p11": 0.0, "cr_acum": 81.5, "t12": 0, "p12": 0.0}, {"cohort": "Abr", "total_trial": 122, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 14, "p4": 11.5, "t5": 57, "p5": 46.7, "t6": 7, "p6": 5.7, "t7": 1, "p7": 0.8, "t8": 0, "p8": 0.0, "t9": 1, "p9": 0.8, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "cr_acum": 65.6, "t12": 0, "p12": 0.0}, {"cohort": "May", "total_trial": 207, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 7, "p5": 3.4, "t6": 91, "p6": 44.0, "t7": 20, "p7": 9.7, "t8": 5, "p8": 2.4, "t9": 0, "p9": 0.0, "t10": 1, "p10": 0.5, "t11": 2, "p11": 1.0, "cr_acum": 60.9, "t12": 0, "p12": 0.0}, {"cohort": "Jun", "total_trial": 165, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 6, "p6": 3.6, "t7": 71, "p7": 43.0, "t8": 9, "p8": 5.5, "t9": 2, "p9": 1.2, "t10": 1, "p10": 0.6, "t11": 1, "p11": 0.6, "cr_acum": 54.5, "t12": 0, "p12": 0.0}, {"cohort": "Jul", "total_trial": 179, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 10, "p7": 5.6, "t8": 85, "p8": 47.5, "t9": 10, "p9": 5.6, "t10": 4, "p10": 2.2, "t11": 4, "p11": 2.2, "cr_acum": 63.1, "t12": 0, "p12": 0.0}, {"cohort": "Ago", "total_trial": 180, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 28, "p8": 15.6, "t9": 71, "p9": 39.4, "t10": 4, "p10": 2.2, "t11": 3, "p11": 1.7, "cr_acum": 58.9, "t12": 0, "p12": 0.0}, {"cohort": "Sep", "total_trial": 160, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 23, "p9": 14.4, "t10": 55, "p10": 34.4, "t11": 12, "p11": 7.5, "cr_acum": 56.2, "t12": 0, "p12": 0.0}, {"cohort": "Oct", "total_trial": 129, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 32, "p10": 24.8, "t11": 56, "p11": 43.4, "cr_acum": 68.2, "t12": 0, "p12": 0.0}, {"cohort": "Nov", "total_trial": 123, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 30, "p11": 24.4, "cr_acum": 29.3, "t12": 6, "p12": 4.9}, {"cohort": "Dic", "total_trial": 1, "t1": 0, "p1": 0.0, "t2": 0, "p2": 0.0, "t3": 0, "p3": 0.0, "t4": 0, "p4": 0.0, "t5": 0, "p5": 0.0, "t6": 0, "p6": 0.0, "t7": 0, "p7": 0.0, "t8": 0, "p8": 0.0, "t9": 0, "p9": 0.0, "t10": 0, "p10": 0.0, "t11": 0, "p11": 0.0, "t12": 0, "p12": 0.0, "cr_acum": 0.0}], "utms_source": [{"source": "ig", "aplic": 572, "trial": 149, "cust": 120, "cr_trial": 26.0, "cr": 21.0}, {"source": "fb", "aplic": 171, "trial": 49, "cust": 35, "cr_trial": 28.7, "cr": 20.5}, {"source": "tiktok", "aplic": 66, "trial": 22, "cust": 20, "cr_trial": 33.3, "cr": 30.3}, {"source": "influencer", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"source": "activecampaign", "aplic": 4, "trial": 4, "cust": 3, "cr_trial": 100.0, "cr": 75.0}], "utms_medium": [{"medium": "paid", "aplic": 787, "trial": 205, "cust": 162, "cr_trial": 26.0, "cr": 20.6}, {"medium": "social", "aplic": 37, "trial": 17, "cust": 14, "cr_trial": 45.9, "cr": 37.8}, {"medium": "organic", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"medium": "email", "aplic": 4, "trial": 4, "cust": 3, "cr_trial": 100.0, "cr": 75.0}], "utms_campaign": [{"name": "RO_MX_LEA_PRO_MembresíaSOMA+", "aplic": 23, "trial": 9, "cust": 9, "cr_trial": 39.1, "cr": 39.1}, {"name": "RO_MX_VID_BRA_VideoViews", "aplic": 15, "trial": 5, "cust": 5, "cr_trial": 33.3, "cr": 33.3}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía", "aplic": 176, "trial": 61, "cust": 53, "cr_trial": 34.7, "cr": 30.1}, {"name": "MX_MF_35-65_FBIG_INT_lujos", "aplic": 18, "trial": 5, "cust": 5, "cr_trial": 27.8, "cr": 27.8}, {"name": "RO_MX_LEA_PRO_MembresíaSOMA+ INFLUENCER", "aplic": 102, "trial": 25, "cust": 24, "cr_trial": 24.5, "cr": 23.5}, {"name": "MX_MF_28-65_FBIG_INT_ocio_FormPreRegistroCompleto", "aplic": 16, "trial": 5, "cust": 3, "cr_trial": 31.2, "cr": 18.8}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía · LAL_BaseSoma", "aplic": 36, "trial": 6, "cust": 4, "cr_trial": 16.7, "cr": 11.1}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía · INT_BRANDING", "aplic": 47, "trial": 13, "cust": 5, "cr_trial": 27.7, "cr": 10.6}, {"name": "RO_MX_LEA_PRO_MembresíaSOMA+ INFLUENCER · Open Advantage", "aplic": 172, "trial": 23, "cust": 13, "cr_trial": 13.4, "cr": 7.6}, {"name": "RO_MX_LEA_PRO_AplicaciónWebMembresía · INT_ocio", "aplic": 44, "trial": 7, "cust": 3, "cr_trial": 15.9, "cr": 6.8}], "utms_content": [{"name": "PRO_IMG_WEB_estatica 27ENE", "aplic": 6, "trial": 6, "cust": 6, "cr_trial": 100.0, "cr": 100.0}, {"name": "PRO_VID_WEB_Coche llegando", "aplic": 9, "trial": 6, "cust": 5, "cr_trial": 66.7, "cr": 55.6}, {"name": "MX_MF_25-55_TIKTOK_INT_Creadores", "aplic": 5, "trial": 3, "cust": 3, "cr_trial": 60.0, "cr": 60.0}, {"name": "PRO_CAR_WEB_2x1Boliche", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"name": "BRA_IMG_WEB_CINE", "aplic": 6, "trial": 3, "cust": 3, "cr_trial": 50.0, "cr": 50.0}, {"name": "{{ad name}}", "aplic": 18, "trial": 8, "cust": 8, "cr_trial": 44.4, "cr": 44.4}, {"name": "PRO_VID_WEB_Eduardo Olvera", "aplic": 30, "trial": 13, "cust": 13, "cr_trial": 43.3, "cr": 43.3}, {"name": "link_in_bio", "aplic": 37, "trial": 17, "cust": 14, "cr_trial": 45.9, "cr": 37.8}, {"name": "PRO_VID_WEB_MonicaCervantes", "aplic": 11, "trial": 4, "cust": 4, "cr_trial": 36.4, "cr": 36.4}, {"name": "PRO_VID_WEB_LuisCarlos", "aplic": 14, "trial": 5, "cust": 5, "cr_trial": 35.7, "cr": 35.7}, {"name": "romantizando_soma", "aplic": 15, "trial": 5, "cust": 5, "cr_trial": 33.3, "cr": 33.3}, {"name": "PRO_VID_WEB_YAEL_v2", "aplic": 12, "trial": 3, "cust": 3, "cr_trial": 25.0, "cr": 25.0}, {"name": "PRO_CAR_WEB_Valet", "aplic": 20, "trial": 5, "cust": 5, "cr_trial": 25.0, "cr": 25.0}], "mrr_real": [443330, 458550, 507380, 531540, 589760, 645660], "mrr_movement": [{"mes": "Ene", "nuevo": 37940, "reac": 62420, "expan": 5690, "perdida": -70010, "contrac": -4880, "neto": 31160, "cierre": 443330}, {"mes": "Feb", "nuevo": 54290, "reac": 43250, "expan": 2850, "perdida": -81070, "contrac": -4100, "neto": 15220, "cierre": 458550}, {"mes": "Mar", "nuevo": 59190, "reac": 60740, "expan": 950, "perdida": -71060, "contrac": -990, "neto": 48830, "cierre": 507380}, {"mes": "Abr", "nuevo": 80930, "reac": 55300, "expan": 2990, "perdida": -112010, "contrac": -3050, "neto": 24160, "cierre": 531540}, {"mes": "May", "nuevo": 126718, "reac": 52460, "expan": 950, "perdida": -120918, "contrac": -990, "neto": 58220, "cierre": 589760}, {"mes": "Jun", "nuevo": 167440, "reac": 71100, "expan": 3800, "perdida": -182540, "contrac": -3900, "neto": 55900, "cierre": 645660}], "trial_types": [{"tipo": "30 días", "n": 461, "cr": 82.4, "sin_tarjeta": 0}, {"tipo": "15 días", "n": 586, "cr": 37.2, "sin_tarjeta": 82}, {"tipo": "Otra duración", "n": 90, "cr": 100.0, "sin_tarjeta": 0, "otra": true}], "trial_types_corte": "2 dic 2026", "kpis": {"mrr": 645660, "customers_activos": 352, "cac_jun": 804, "backlog": 70, "ratio_entrada": 1.37, "cr_apro": 96.7, "total_aplic": 1226, "total_cust": 430}, "pend_may": 29, "pend_jun": 45};
 
 // mkChart: destroy existing chart before creating new one
 function mkChart(id, config) {
@@ -599,7 +597,7 @@ var asofEls = {
   'sql-page-sub': 'Personas aprobadas que aún no han iniciado su periodo de prueba · al '+ASOF+' · Lead y Subscriber excluidos',
   'sql-aging-card-sub': 'SQL sin trial · días desde aprobación al '+ASOF,
   'ciclo-page-sub': 'Desde la aplicación hasta el pago · Fuente: AC (congelada al 3 nov 2026)',
-  'semanal-page-sub': 'Últimas 9 semanas · Semana actual: S48 · Fuente: aplicantes AC (congelada al 3 nov) + HubSpot; trials y nuevos de pago Stripe'
+  'semanal-page-sub': 'Últimas 9 semanas · Semana actual: S49 · Fuente: aplicantes AC (congelada al 3 nov) + HubSpot; trials y nuevos de pago Stripe'
 };
 Object.keys(asofEls).forEach(function(id) {
   var el = document.getElementById(id);
@@ -665,14 +663,14 @@ if (cancBars) {
 // unified_payments con la misma metodología cada vez que haya un export nuevo.
 // ── MOTIVO DE CANCELACIÓN (dato real: Cancellation Reason de Stripe) ─
 var MOTIVO_CANCELACION = {
-  months: ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov*'],
-  cancellation_requested: [54, 41, 49, 49, 56, 76, 124, 152, 169, 120, 91],
-  payment_failed: [23, 22, 33, 57, 78, 113, 111, 56, 55, 74, 64],
+  months: ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic*'],
+  cancellation_requested: [54, 41, 49, 49, 56, 76, 124, 152, 169, 120, 105, 4],
+  payment_failed: [23, 22, 33, 57, 78, 113, 111, 56, 55, 74, 72, 4],
   por_plan: [
-    {plan:"Cuotas $950 (Anual)", requested:225, failed:379},
-    {plan:"Cuotas $1,050 (Semestral)", requested:230, failed:188},
-    {plan:"Semestral contado", requested:409, failed:89},
-    {plan:"Anual contado", requested:117, failed:30}
+    {plan:"Cuotas $950 (Anual)", requested:232, failed:383},
+    {plan:"Cuotas $1,050 (Semestral)", requested:234, failed:192},
+    {plan:"Semestral contado", requested:412, failed:90},
+    {plan:"Anual contado", requested:121, failed:33}
   ]
 };
 (function() {
@@ -681,9 +679,9 @@ var MOTIVO_CANCELACION = {
   var totFail = d.payment_failed.reduce(function(a,b){return a+b;},0);
   var tot = totReq+totFail;
   var e1v = document.getElementById('motivo-req-val'); if(e1v) e1v.textContent = totReq;
-  var e1s = document.getElementById('motivo-req-sub'); if(e1s) e1s.textContent = Math.round(totReq/tot*100)+'% · $965,460 MRR equiv. (Ene–Nov* 2026)';
+  var e1s = document.getElementById('motivo-req-sub'); if(e1s) e1s.textContent = Math.round(totReq/tot*100)+'% · $982,880 MRR equiv. (Ene–Dic* 2026)';
   var e2v = document.getElementById('motivo-fail-val'); if(e2v) e2v.textContent = totFail;
-  var e2s = document.getElementById('motivo-fail-sub'); if(e2s) e2s.textContent = Math.round(totFail/tot*100)+'% · $672,560 MRR equiv. (Ene–Nov* 2026)';
+  var e2s = document.getElementById('motivo-fail-sub'); if(e2s) e2s.textContent = Math.round(totFail/tot*100)+'% · $684,250 MRR equiv. (Ene–Dic* 2026)';
 
   mkChart('motivoMesChart', {
     type: 'bar',
@@ -845,11 +843,11 @@ var CONTADO_10800 = {
 // Fuente: Stripe Payments histórico (bruto) + export de Reembolsos/Disputas (neto).
 // El archivo de reembolsos solo está confirmado hasta el 1 ago 2026 — meses posteriores subestiman reembolsos.
 var REV_MENSUAL = {
-  months: ['2025-01','2025-02','2025-03','2025-04','2025-05','2025-06','2025-07','2025-08','2025-09','2025-10','2025-11','2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11'],
-  monthLabels: ['Ene 25','Feb 25','Mar 25','Abr 25','May 25','Jun 25','Jul 25','Ago 25','Sep 25','Oct 25','Nov 25','Dic 25','Ene 26','Feb 26','Mar 26','Abr 26','May 26','Jun 26','Jul 26','Ago 26','Sep 26','Oct 26','Nov 26*'],
-  bruto: [408602,285201,387961,349836,322260,398450,430607,396773,560599,510541,454794,533541,671722,589087,702274,666727,765758,953095,876720,980402,1036297,984380,817346],
-  neto:  [385962,278211,371064,348886,321210,398450,430593,393836,557549,507591,454794,533541,664832,589087,691474,666727,748274,953095,857980,978502,1035247,984380,817346],
-  nuevos:[99,54,57,36,16,46,23,15,53,42,44,34,40,52,50,49,64,93,80,89,77,63,49],
+  months: ['2025-01','2025-02','2025-03','2025-04','2025-05','2025-06','2025-07','2025-08','2025-09','2025-10','2025-11','2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11','2026-12'],
+  monthLabels: ['Ene 25','Feb 25','Mar 25','Abr 25','May 25','Jun 25','Jul 25','Ago 25','Sep 25','Oct 25','Nov 25','Dic 25','Ene 26','Feb 26','Mar 26','Abr 26','May 26','Jun 26','Jul 26','Ago 26','Sep 26','Oct 26','Nov 26','Dic 26*'],
+  bruto: [408602,285201,387961,349836,322260,398450,430607,396773,560599,510541,454794,533541,671722,589087,702274,666727,765758,953095,876720,980402,1036297,984380,998421,58891],
+  neto:  [385962,278211,371064,348886,321210,398450,430593,393836,557549,507591,454794,533541,664832,589087,691474,666727,748274,953095,857980,978502,1035247,984380,987621,58891],
+  nuevos:[99,54,57,36,16,46,23,15,53,42,44,34,40,52,50,49,64,93,80,89,77,63,57,1],
 };
 (function() {
   var d = REV_MENSUAL;
@@ -883,16 +881,16 @@ var REV_MENSUAL = {
 // ── NUEVOS MIEMBROS DE PAGO POR PLAN (desglose mensual) ──────
 // Fuente: Stripe Payments histórico completo · primer pago válido por cliente, por mes.
 var NUEVOS_POR_PLAN = {
-  months: ['2025-01','2025-02','2025-03','2025-04','2025-05','2025-06','2025-07','2025-08','2025-09','2025-10','2025-11','2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11'],
-  monthLabels: ['Ene 25','Feb 25','Mar 25','Abr 25','May 25','Jun 25','Jul 25','Ago 25','Sep 25','Oct 25','Nov 25','Dic 25','Ene 26','Feb 26','Mar 26','Abr 26','May 26','Jun 26','Jul 26','Ago 26','Sep 26','Oct 26','Nov 26*'],
-  cuotas950:  [36,26,27,10,4,21,8,3,20,20,24,12,18,22,20,26,30,39,44,42,37,22,21],
-  cuotas1050: [24,11,9,12,3,8,4,0,9,10,11,8,11,8,11,9,12,17,20,24,21,23,9],
-  semestral:  [26,10,14,9,6,10,5,4,11,9,6,6,4,13,13,8,9,23,8,17,13,12,12],
-  anual:      [13,7,7,5,3,7,6,8,13,3,3,8,7,9,6,6,13,14,8,6,6,6,7],
+  months: ['2025-01','2025-02','2025-03','2025-04','2025-05','2025-06','2025-07','2025-08','2025-09','2025-10','2025-11','2025-12','2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07','2026-08','2026-09','2026-10','2026-11','2026-12'],
+  monthLabels: ['Ene 25','Feb 25','Mar 25','Abr 25','May 25','Jun 25','Jul 25','Ago 25','Sep 25','Oct 25','Nov 25','Dic 25','Ene 26','Feb 26','Mar 26','Abr 26','May 26','Jun 26','Jul 26','Ago 26','Sep 26','Oct 26','Nov 26','Dic 26*'],
+  cuotas950:  [36,26,27,10,4,21,8,3,20,20,24,12,18,22,20,26,30,39,44,42,37,22,26,0],
+  cuotas1050: [24,11,9,12,3,8,4,0,9,10,11,8,11,8,11,9,12,17,20,24,21,23,10,0],
+  semestral:  [26,10,14,9,6,10,5,4,11,9,6,6,4,13,13,8,9,23,8,17,13,12,13,0],
+  anual:      [13,7,7,5,3,7,6,8,13,3,3,8,7,9,6,6,13,14,8,6,6,6,8,1],
   // Reactivados vía cupón Winback (XKZUrVaW, 1q57QXHO) — clientes que YA habían pagado antes,
   // canceraron, y regresaron con 15% de descuento. No son "nuevos" (no es su primer pago nunca),
   // por eso van en categoría aparte, no restan de las demas series.
-  reactivados: [1,0,0,0,0,0,0,0,5,1,0,0,0,0,0,0,1,0,0,0,18,2,0],
+  reactivados: [1,0,0,0,0,0,0,0,5,1,0,0,0,0,0,0,1,0,0,0,18,2,0,0],
 };
 var PLAN_COLORS = {
   'Cuotas $950 (Anual)': '#A6BAC2',
@@ -1074,9 +1072,9 @@ var NUEVOS_NOTAS = {
 // ── ORIGEN DEL MRR PERDIDO (nuevos 2026 vs. veteranos) — GROUND TRUTH ─
 // Fuente: Ended At real de Stripe Subscriptions, cruzado con cohorte de primer pago (año).
 var ORIGEN_MRR = {
-months: ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov*'],
-veteranos: [51730, 41930, 57760, 56510, 41070, 62190, 62910, 38610, 53480, 55180, 52370],
-nuevos:    [0, 1900, 1050, 1900, 2940, 11800, 22970, 34850, 45660, 44530, 39640],
+months: ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic*'],
+veteranos: [51730, 41930, 57760, 56510, 41070, 62190, 62910, 38610, 53480, 55180, 58870, 3940],
+nuevos:    [0, 1900, 1050, 1900, 2940, 11800, 22970, 34850, 45660, 44530, 45720, 950],
 };
 (function() {
   var d = ORIGEN_MRR;
@@ -1105,20 +1103,20 @@ nuevos:    [0, 1900, 1050, 1900, 2940, 11800, 22970, 34850, 45660, 44530, 39640]
 // ── TRIALS & MEMBRESÍAS ─────────────────────────────────────
 // Única fuente a actualizar con cada base nueva de Stripe Subscriptions.
 var SUBS_SNAPSHOT = {
-  updated: '26 nov 2026',
-  trials_total: 62,
-  trials_mrr_potencial: 218780,
+  updated: '2 dic 2026',
+  trials_total: 56,
+  trials_mrr_potencial: 193080,
   trials_buckets: [
-    {label:'0–10 días', n:32, color:'#DC2626'},
-    {label:'11–20 días', n:13, color:'#EF9F27'},
-    {label:'21–30 días', n:17, color:'#1D9E75'}
+    {label:'0–10 días', n:22, color:'#DC2626'},
+    {label:'11–20 días', n:16, color:'#EF9F27'},
+    {label:'21–30 días', n:18, color:'#1D9E75'}
   ],
   membresias_por_tipo: [
-    {label:'Cuotas $950', n:533, color:'#A6BAC2'},
-    {label:'Anual', n:245, color:'#1D9E75'},
-    {label:'Semestral', n:191, color:'#378ADD'},
-    {label:'Trial', n:62, color:'#FF8D6B', esTrial:true},
-    {label:'Cuotas $1,050', n:145, color:'#EF9F27'}
+    {label:'Cuotas $950', n:539, color:'#A6BAC2'},
+    {label:'Anual', n:248, color:'#1D9E75'},
+    {label:'Semestral', n:189, color:'#378ADD'},
+    {label:'Trial', n:56, color:'#FF8D6B', esTrial:true},
+    {label:'Cuotas $1,050', n:146, color:'#EF9F27'}
   ],
   altas_por_mes: [
     {label:'Ene', n:142},
@@ -1131,35 +1129,38 @@ var SUBS_SNAPSHOT = {
     {label:'Ago', n:252},
     {label:'Sep', n:239},
     {label:'Oct', n:207},
-    {label:'Nov', n:170}
+    {label:'Nov', n:200},
+    {label:'Dic', n:5}
   ],
-  past_due_mrr: 59940,
+  past_due_mrr: 56880,
   past_due: [
-    {nombre:"Antonio Vega Mateos", email:"antoniovegamat@gmail.com", tel:"+522226812674", plan:"Anual"},
-    {nombre:"Berenive Lagunas", email:"berenicelagunas@aol.com", tel:"+525578126336", plan:"Anual"},
-    {nombre:"FRANCISCA MARIA LEYVA ORRANTIA", email:"mariaa_lo116@hotmail.com", tel:"+525511281672", plan:"Cuotas $1,050"},
-    {nombre:"Marco Montiel", email:"marcomontielc@hotmail.com", tel:"+525534755508", plan:"Semestral"},
-    {nombre:"Aldo Giordano", email:"aldogh13@hotmail.com", tel:"+525591991270", plan:"Cuotas $1,050"},
-    {nombre:"Geraldine Vanessa Massso Bueso", email:"geraldine.massobueso@gmail.com", tel:"+525633977789", plan:"Cuotas $1,050"},
-    {nombre:"Alexis Vicente Velez", email:"alex18049771@gmail.com", tel:"+525518891209", plan:"Cuotas $950"},
-    {nombre:"Alejandra Hernandez Dominguez", email:"2141305@ca.edu.mx", tel:"+525579509663", plan:"Anual"},
+    {nombre:"Marissa Garcia", email:"garciamarissa23@gmail.com", tel:"+525527376647", plan:"Semestral"},
+    {nombre:"José manuel Moran", email:"manuelmoran@me.com", tel:"+525525636841", plan:"Anual"},
+    {nombre:"Manuel Muradas", email:"manuel.muradas@privatecapital.com.mx", tel:"+525554150180", plan:"Semestral"},
+    {nombre:"Mayensi Leon", email:"liki.marche@gmail.com", tel:"+525585055940", plan:"Cuotas $1,050"},
+    {nombre:"Mayensi Leon", email:"liki.marche@gmail.com", tel:"+525585055940", plan:"Cuotas $1,050"},
+    {nombre:"Lilian Rodríguez López", email:"rodriguezlopez_l@icloud.com", tel:"+525511266146", plan:"Cuotas $1,050"},
+    {nombre:"Daniel Sanchez Acosta", email:"sanchezacostadaniel@gmail.com", tel:"+525536973039", plan:"Cuotas $1,050"},
+    {nombre:"Regina Becerra", email:"rbh.becerrah@gmail.com", tel:"+525620172877", plan:"Cuotas $950"},
+    {nombre:"Manuel Alejandro Monteagudo", email:"mmonteagudoh@hotmail.com", tel:"+525569690303", plan:"Cuotas $950"},
+    {nombre:"Alfredo Castellanos Cruz", email:"alfcatellanos@gmail.com", tel:"+525546544802", plan:"Cuotas $1,050"},
+    {nombre:"Roberto Murillo", email:"beto_murray1991@hotmail.com", tel:"+525610491506", plan:"Cuotas $950"},
+    {nombre:"Enrique Vargas González", email:"envago@me.com", tel:"+525628467976", plan:"Cuotas $950"},
     {nombre:"Hortencia Díaz", email:"horteds@gmail.com", tel:"+525576622662", plan:"Cuotas $1,050"},
-    {nombre:"Eduardo Antonio González Infante", email:"lalo.inf4@gmail.com", tel:"+527228215082", plan:"Cuotas $950"},
-    {nombre:"María Renée García Rodríguez", email:"mariaren12@gmail.com", tel:"+525539016325", plan:"Cuotas $950"},
-    {nombre:"Erick Velasco", email:"erickvel37@gmail.com", tel:"+525579410199", plan:"Cuotas $1,050"},
-    {nombre:"regina marquez marquez", email:"regina.marqueezm@gmail.com", tel:"+525580314093", plan:"Cuotas $950"},
-    {nombre:"Roberto Ortiz", email:"robertoortiz.03@gmail.com", tel:"+525525596721", plan:"Cuotas $950"},
-    {nombre:"Brianda Hernández", email:"bs.hernandez88@gmail.com", tel:"+525540265063", plan:"Cuotas $950"},
-    {nombre:"Alberto Gallegos", email:"juanchocogallo@gmail.com", tel:"+525531786606", plan:"Cuotas $1,050"},
-    {nombre:"Brenda Elisa Cabrera Rocha", email:"brenda.cabrera.r@gmail.com", tel:"+525544410736", plan:"Cuotas $950"},
-    {nombre:"Rodolfo Bocanegra", email:"rboca92@gmail.com", tel:"+525535661942", plan:"Cuotas $950"},
-    {nombre:"Bárbara Edith González Rosas", email:"barbara_edith@live.com.mx", tel:"+525613808003", plan:"Cuotas $950"},
-    {nombre:"Marco leonardo Pérez Alvarez", email:"marco.pereza25@gmail.com", tel:"+525568892761", plan:"Cuotas $1,050"},
-    {nombre:"Renata Ezquerro", email:"renata.ezquerro@gmail.com", tel:"+525528607226", plan:"Cuotas $950"},
+    {nombre:"Ricardo Belmont", email:"licbelmonts@gmail.com", tel:"+525514528709", plan:"Cuotas $950"},
+    {nombre:"Haifa Levy", email:"haiifalevy@gmail.com", tel:"+525535008658", plan:"Cuotas $950"},
+    {nombre:"Hector Conde", email:"hcondealfa@gmail.com", tel:"+525513813371", plan:"Cuotas $950"},
+    {nombre:"Rodrigo Flores", email:"rodfft12@outlook.com", tel:"+525539034272", plan:"Cuotas $950"},
+    {nombre:"Diana Coss", email:"contacto@dianasm.com", tel:"+525559099446", plan:"Cuotas $950"},
+    {nombre:"Mariela Cardona", email:"mariela3.cs@gmail.com", tel:"", plan:"Cuotas $950"},
+    {nombre:"Felipe Celaya", email:"generalpipe@outlook.com", tel:"+525535006790", plan:"Cuotas $950"},
+    {nombre:"Michelle Berumen Santander", email:"michelleberumen1001@gmail.com", tel:"+525579600220", plan:"Cuotas $950"},
+    {nombre:"Sofia Perez", email:"spf1811@gmail.com", tel:"+525531059592", plan:"Cuotas $950"},
     {nombre:"Marianela Valdez", email:"marianela_valdez@mac.com", tel:"+525544943179", plan:"Cuotas $950"},
-    {nombre:"Jose Alberto Beltran", email:"j.a_beltran@consultant.com", tel:"+525530294951", plan:"Cuotas $950"},
-    {nombre:"Saul Sandoval", email:"saul.sandoval.t@gmail.com", tel:"+525510531570", plan:"Cuotas $950"},
-    {nombre:"Laura Garduño", email:"lauragr_1989@hotmail.com", tel:"+525560707885", plan:"Cuotas $950"},
+    {nombre:"Maria Fernanda Gomez", email:"fergs096@gmail.com", tel:"+522221396411", plan:"Cuotas $950"},
+    {nombre:"Alejandro Ibarra", email:"alexibarragarrido@gmail.com", tel:"+525541818712", plan:"Cuotas $950"},
+    {nombre:"Sergio Miranda", email:"smm301mx@gmail.com", tel:"+525526853670", plan:"Anual"},
+    {nombre:"Nestor Chagoya", email:"nechagoya@gmail.com", tel:"+525526998098", plan:"Cuotas $950"},
     {nombre:"Irma Flores", email:"irma.flores.ruiz.ifr@gmail.com", tel:"+525554101755", plan:"Cuotas $950"}
   ]
 };
@@ -1220,7 +1221,7 @@ var SUBS_SNAPSHOT = {
       pdBody.innerHTML += '<tr><td>'+p.nombre+'</td><td>'+p.email+'</td><td>'+telTxt+'</td><td>'+p.plan+'</td></tr>';
     });
     var tblSub = document.getElementById('pastdue-table-sub');
-    if (tblSub) tblSub.textContent = 'Nombre, correo y teléfono · teléfono cruzado con la base de AC ('+conTel+' de '+s.past_due.length+' encontrados)';
+    if (tblSub) tblSub.textContent = 'Nombre, correo y teléfono · teléfono tomado de pagos, HubSpot, AC y clientes de Stripe ('+conTel+' de '+s.past_due.length+' encontrados)';
   }
 })();
 
@@ -1256,15 +1257,15 @@ renderDist('dist-tc', EXTRA.lifecycle.tc.dist);
 
 // ── COMPARATIVA SEMANAL ─────────────────────────────────────
 var semData = [
-  {sem:'S40',fecha:'28 Sep',aplic:76,trial:33,cust:18},
   {sem:'S41',fecha:'5 Oct',aplic:78,trial:35,cust:15},
   {sem:'S42',fecha:'12 Oct',aplic:75,trial:26,cust:10},
   {sem:'S43',fecha:'19 Oct',aplic:49,trial:32,cust:15},
   {sem:'S44',fecha:'26 Oct',aplic:62,trial:23,cust:14},
   {sem:'S45',fecha:'2 Nov',aplic:84,trial:38,cust:13},
-  {sem:'S46',fecha:'9 Nov',aplic:50,trial:29,cust:19},
-  {sem:'S47',fecha:'16 Nov',aplic:61,trial:22,cust:13},
-  {sem:'S48',fecha:'23 Nov',aplic:22,trial:13,cust:4},
+  {sem:'S46',fecha:'9 Nov',aplic:50,trial:28,cust:19},
+  {sem:'S47',fecha:'16 Nov',aplic:61,trial:21,cust:13},
+  {sem:'S48',fecha:'23 Nov',aplic:44,trial:23,cust:9},
+  {sem:'S49',fecha:'30 Nov',aplic:10,trial:8,cust:4},
 ];
 
 mkChart('weeklyChart', {
@@ -1272,9 +1273,9 @@ mkChart('weeklyChart', {
   data:{
     labels: semData.map(function(w){ return w.sem+'\n'+w.fecha; }),
     datasets:[
-      {label:'Aplicantes',data:semData.map(function(w){return w.aplic;}),backgroundColor:semData.map(function(w){return w.sem==='S48'?'#A6BAC266':'#A6BAC2';}),borderRadius:4},
-      {label:'Trials',data:semData.map(function(w){return w.trial;}),backgroundColor:semData.map(function(w){return w.sem==='S48'?'#1D9E7566':'#1D9E75';}),borderRadius:4},
-      {label:'Nuevos de pago',data:semData.map(function(w){return w.cust;}),backgroundColor:semData.map(function(w){return w.sem==='S48'?'#FF8D6B66':'#FF8D6B';}),borderRadius:4},
+      {label:'Aplicantes',data:semData.map(function(w){return w.aplic;}),backgroundColor:semData.map(function(w){return w.sem==='S49'?'#A6BAC266':'#A6BAC2';}),borderRadius:4},
+      {label:'Trials',data:semData.map(function(w){return w.trial;}),backgroundColor:semData.map(function(w){return w.sem==='S49'?'#1D9E7566':'#1D9E75';}),borderRadius:4},
+      {label:'Nuevos de pago',data:semData.map(function(w){return w.cust;}),backgroundColor:semData.map(function(w){return w.sem==='S49'?'#FF8D6B66':'#FF8D6B';}),borderRadius:4},
     ]
   },
   options:{
@@ -1304,17 +1305,17 @@ if (wtbl) {
   if (!semData || !semData.length) return;
   var s0 = semData[0].sem, sN = semData[semData.length-1].sem;
   var subEl = document.getElementById('semanal-chart-sub');
-  if (subEl) subEl.textContent = s0+'–'+sN+' · últimas 9 semanas · S48 en curso';
+  if (subEl) subEl.textContent = s0+'–'+sN+' · últimas 9 semanas · S49 en curso';
 })();
 
 // ── RESUMEN ────────────────────────────────────────────────
 mkChart('mrrResumenChart', {
   type:'bar',
   data:{
-    labels:['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov*'],
+    labels:['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic*'],
     datasets:[{
-      data:[443330,458550,507380,531540,589760,645660,701640,759510,703343,713090,700510],
-      backgroundColor:['#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','rgba(255,141,107,0.75)'],
+      data:[443330,458550,507380,531540,589760,645660,701640,759510,703343,713090,710783,712490],
+      backgroundColor:['#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','#A6BAC2','rgba(255,141,107,0.75)'],
 borderRadius:6, borderSkipped:false
     }]
   },
@@ -1335,7 +1336,8 @@ var MRR_MOV = [
   {mes:'Abr',inicio:507380,nuevo:80930, reac:55300,expan:2990, perdida:112010,contrac:3050,neto:24160, cierre:531540},
   {mes:'May',inicio:531540,nuevo:126718,reac:52460,expan:950,  perdida:120918,contrac:990, neto:58220, cierre:589760},
   {mes:'Jun',inicio:589760,nuevo:167440,reac:71100,expan:3800, perdida:182540,contrac:3900,neto:55900, cierre:645660},
-  {mes:'Jul',inicio:645660,nuevo:147280,reac:103460,expan:3900,   perdida:194670, contrac:3990,neto:55980, cierre:701640}, {mes:'Ago',inicio:701640,nuevo:144430,reac:110070,expan:4980,   perdida:196770, contrac:4840,neto:57870, cierre:759510}, {mes:'Sep',inicio:759510,nuevo:157585,reac:122885,expan:2665,   perdida:335975, contrac:3328,neto:-56168, cierre:703343}, {mes:'Oct',inicio:703343,nuevo:106360,reac:118565,expan:2388,   perdida:213255, contrac:4310,neto:9748, cierre:713090}, {mes:'Nov*',inicio:713090,nuevo:58470,reac:106993,expan:4038,   perdida:175975, contrac:6105,neto:-12580, cierre:700510,parcial:true},
+  {mes:'Jul',inicio:645660,nuevo:147280,reac:103460,expan:3900,   perdida:194670, contrac:3990,neto:55980, cierre:701640}, {mes:'Ago',inicio:701640,nuevo:144430,reac:110070,expan:4980,   perdida:196770, contrac:4840,neto:57870, cierre:759510}, {mes:'Sep',inicio:759510,nuevo:157585,reac:122885,expan:2665,   perdida:335975, contrac:3328,neto:-56168, cierre:703343}, {mes:'Oct',inicio:703343,nuevo:106360,reac:118565,expan:2388,   perdida:213255, contrac:4310,neto:9748, cierre:713090}, {mes:'Nov',inicio:713090,nuevo:65120,reac:130795,expan:4038,   perdida:196155, contrac:6105,neto:-2308, cierre:710783},
+  {mes:'Dic*',inicio:710783,nuevo:4830,reac:5088,expan:1050,   perdida:9260, contrac:0,neto:1708, cierre:712490,parcial:true},
 ];
 
 // Wiring dinámico: KPI, chart-sub y semáforo de MRR se derivan de MRR_MOV + ASOF_DAY
@@ -1486,8 +1488,8 @@ if (ttEl) {
 })();
 
 // Cohort table
-var trialCols = 11;
-var mNames = ['','Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov'];
+var trialCols = 12;
+var mNames = ['','Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
 var ctbl = document.getElementById('cohort-table');
 if (ctbl) {
   var headers = '';
@@ -1592,13 +1594,13 @@ if (mmtbl) {
 var pL=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
 var avgNetoCerrado = MRR_MOV.filter(function(r){return !r.parcial;}).reduce(function(s,r){return s+r.neto;},0) / MRR_MOV.filter(function(r){return !r.parcial;}).length;
 var CONSERVADOR_MENSUAL = 35000; // escenario fijo conservador, $35,000 MXN/mes
-var cs=[null,null,null,null,null,null,null,null,null,713090],bs=[null,null,null,null,null,null,null,null,null,713090];
-var cv=713090,bv=713090;
-for(var i=0;i<2;i++){cv+=CONSERVADOR_MENSUAL;bv+=avgNetoCerrado;cs.push(Math.round(cv));bs.push(Math.round(bv));}
+var cs=[null,null,null,null,null,null,null,null,null,null,710783],bs=[null,null,null,null,null,null,null,null,null,null,710783];
+var cv=710783,bv=710783;
+for(var i=0;i<1;i++){cv+=CONSERVADOR_MENSUAL;bv+=avgNetoCerrado;cs.push(Math.round(cv));bs.push(Math.round(bv));}
 mkChart('mrrProy',{
   type:'line',
   data:{labels:pL,datasets:[
-    {label:'Real',data:[443330,458550,507380,531540,589760,645660,701640,759510,703343,713090,null,null],borderColor:'#FF8D6B',backgroundColor:'rgba(255,141,107,0.1)',tension:.3,pointRadius:4,fill:true,borderWidth:2.5},
+    {label:'Real',data:[443330,458550,507380,531540,589760,645660,701640,759510,703343,713090,710783,null],borderColor:'#FF8D6B',backgroundColor:'rgba(255,141,107,0.1)',tension:.3,pointRadius:4,fill:true,borderWidth:2.5},
     {label:'Conservador ($35K/mes)',data:cs,borderColor:'#EF9F27',backgroundColor:'transparent',tension:.3,pointRadius:3,borderDash:[5,4],borderWidth:1.5},
     {label:'Base (prom. crecimiento 2026)',data:bs,borderColor:'#378ADD',backgroundColor:'transparent',tension:.3,pointRadius:3,borderWidth:2}
   ]},
@@ -1656,7 +1658,7 @@ if (bltbl) {
   blb.innerHTML += '<tr class="tr-tot"><td class="l">Total</td><td>'+blt.s+'</td><td>—</td><td>—</td><td>—</td><td style="color:#378ADD">'+blt.e+'</td></tr>';
 }
 
-var aging=[{label:'< 7 días',n:48,color:'#1D9E75'},{label:'7–30 días',n:186,color:'#A6BAC2'},{label:'31–60 días',n:209,color:'#EF9F27'},{label:'61–90 días',n:215,color:'#DC2626'},{label:'> 90 días',n:1108,color:'#7B1F1F'}];
+var aging=[{label:'< 7 días',n:34,color:'#1D9E75'},{label:'7–30 días',n:177,color:'#A6BAC2'},{label:'31–60 días',n:215,color:'#EF9F27'},{label:'61–90 días',n:209,color:'#DC2626'},{label:'> 90 días',n:1152,color:'#7B1F1F'}];
 var agingEl = document.getElementById('sql-aging-bars');
 if (agingEl) {
   agingEl.innerHTML = aging.map(function(a){
@@ -1669,7 +1671,7 @@ if (agingEl) {
 
 // ── TRIALS POR TIPO DE PRUEBA (Stripe Subscriptions) ─────────
 // 15 días = prueba de 14 a 16 días · 30 días = prueba de 29 a 31 días · Otra duración = extensión distinta a 15 o 30 días (sobre todo de 1 a 9 días, con duración exacta en días y cobro automático al terminar).
-var TRIALS_TIPO = {"months": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov"], "d15": [0, 0, 8, 43, 91, 69, 93, 110, 103, 77, 50], "d30": [57, 58, 58, 63, 110, 89, 76, 52, 44, 32, 36], "otra": [23, 13, 15, 16, 6, 7, 10, 18, 13, 20, 22], "c15": [null, null, null, 23, 31, 17, 41, 45, 38, 43, 50], "n15": [0, 0, 8, 43, 91, 69, 93, 110, 103, 77, 10], "c30": [89, 84, 84, 86, 83, 80, 84, 77, 80, 95, null], "n30": [57, 58, 58, 63, 110, 89, 76, 52, 44, 20, 0]};
+var TRIALS_TIPO = {"months": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"], "d15": [0, 0, 8, 43, 91, 69, 93, 110, 103, 77, 50, 1], "d30": [57, 58, 58, 63, 110, 89, 76, 52, 44, 32, 46, 0], "otra": [23, 13, 15, 16, 6, 7, 10, 18, 13, 20, 27, 0], "c15": [null, null, null, 23, 31, 17, 41, 45, 39, 51, 33, null], "n15": [0, 0, 8, 43, 91, 69, 93, 110, 103, 77, 30, 0], "c30": [89, 84, 84, 86, 83, 80, 84, 77, 84, 85, null, null], "n30": [57, 58, 58, 63, 110, 89, 76, 52, 44, 27, 0, 0]};
 (function() {
   var T = TRIALS_TIPO, n = T.months.length, last = n - 1;
   var labels = T.months.map(function(m, i){ return i === last ? m + '*' : m; });
@@ -1705,17 +1707,17 @@ var TRIALS_TIPO = {"months": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "
 // ── CALIDAD DE DATOS ─────────────────────────────────────────
 // Partes estaticas (se refrescan en cada actualizacion): fuentes, customers por semana y reconstruccion de MRR.
 (function() {
-  var QCUST = [{"sem": "S40", "crm": 32, "stripe": 18, "parcial": false}, {"sem": "S41", "crm": 24, "stripe": 15, "parcial": false}, {"sem": "S42", "crm": 4, "stripe": 10, "parcial": false}, {"sem": "S43", "crm": 0, "stripe": 15, "parcial": false}, {"sem": "S44", "crm": 0, "stripe": 14, "parcial": false}, {"sem": "S45", "crm": 0, "stripe": 13, "parcial": true}, {"sem": "S46", "crm": 0, "stripe": 19, "parcial": true}, {"sem": "S47", "crm": 0, "stripe": 13, "parcial": true}, {"sem": "S48", "crm": 0, "stripe": 4, "parcial": true}];
+  var QCUST = [{"sem": "S41", "crm": 24, "stripe": 15, "parcial": false}, {"sem": "S42", "crm": 4, "stripe": 10, "parcial": false}, {"sem": "S43", "crm": 0, "stripe": 15, "parcial": false}, {"sem": "S44", "crm": 0, "stripe": 14, "parcial": false}, {"sem": "S45", "crm": 0, "stripe": 13, "parcial": true}, {"sem": "S46", "crm": 0, "stripe": 19, "parcial": true}, {"sem": "S47", "crm": 0, "stripe": 13, "parcial": true}, {"sem": "S48", "crm": 0, "stripe": 9, "parcial": true}, {"sem": "S49", "crm": 0, "stripe": 4, "parcial": true}];
   var QMRR = [{"mes": "Ene", "alt_of": 100360, "alt_rec": 98380, "per_of": 70010, "per_rec": 60510}, {"mes": "Feb", "alt_of": 97540, "alt_rec": 87090, "per_of": 81070, "per_rec": 49710}, {"mes": "Mar", "alt_of": 119930, "alt_rec": 109220, "per_of": 71060, "per_rec": 70460}, {"mes": "Abr", "alt_of": 136230, "alt_rec": 134340, "per_of": 112010, "per_rec": 96810}, {"mes": "May", "alt_of": 179178, "alt_rec": 171790, "per_of": 120918, "per_rec": 103080}, {"mes": "Jun", "alt_of": 238540, "alt_rec": 240840, "per_of": 182540, "per_rec": 175980}, {"mes": "Jul", "alt_of": 250740, "alt_rec": 247720, "per_of": 194670, "per_rec": 204400}, {"mes": "Ago", "alt_of": 254500, "alt_rec": 249930, "per_of": 196770, "per_rec": 186400}, {"mes": "Sep", "alt_of": 280470, "alt_rec": 260680, "per_of": 335975, "per_rec": 204480}, {"mes": "Oct", "alt_of": 224925, "alt_rec": 218840, "per_of": 213255, "per_rec": 181510}];
   var FUENTES = [
     {n:'ActiveCampaign · contactos creados desde ene 2026', c:'3 nov (congelada)', d:0, o:'g', nota:'congelada: ya no se actualiza', a:'Histórico de aplicantes, aprobados, SQL antiguos y cohortes hasta el 3 nov'},
-    {n:'HubSpot · aplicaciones', c:'26 nov', d:0, nota:'fuente única desde el 4 nov · hora de CDMX', a:'Aplicantes, aprobados y SQL pendientes'},
-    {n:'Stripe · MRR mensual', c:'26 nov', d:0, a:'Movimiento de MRR y proyección'},
-    {n:'Stripe · pagos exitosos', c:'26 nov (hasta las 6:54, hora de CDMX)', d:0, nota:'fechas convertidas a hora de CDMX', a:'Ingresos, nuevos de pago, descuentos, snapshot'},
-    {n:'Stripe · reembolsos', c:'26 nov (sin reembolsos de membresía nuevos desde el 4 sept)', d:0, a:'Ingresos netos'},
-    {n:'Stripe · Subscriptions', c:'26 nov (hasta las 10:12, hora de CDMX)', d:0, nota:'fechas convertidas a hora de CDMX', a:'Trials, inicios de prueba, motivo de cancelación, origen del MRR, cuotas y contado'},
-    {n:'Stripe · clientes', c:'12 nov (2,744 clientes)', d:14, a:'Correos y teléfonos para detectar reactivados y contactar pagos vencidos'},
-    {n:'Inversión del mes', c:'oct: $95,531 (cerrado); nov: $78,691 (al 26 nov, fecha asumida)', d:0, a:'CAC'}
+    {n:'HubSpot · aplicaciones', c:'2 dic (hasta las 9:43)', d:0, nota:'fuente única desde el 4 nov · hora de CDMX', a:'Aplicantes, aprobados y SQL pendientes'},
+    {n:'Stripe · MRR mensual', c:'2 dic', d:0, a:'Movimiento de MRR y proyección'},
+    {n:'Stripe · pagos exitosos', c:'2 dic (hasta las 10:16, hora de CDMX)', d:0, nota:'fechas convertidas a hora de CDMX', a:'Ingresos, nuevos de pago, descuentos, snapshot'},
+    {n:'Stripe · reembolsos', c:'2 dic (1 reembolso de membresía nuevo: Anual $10,800 el 28 nov)', d:0, a:'Ingresos netos'},
+    {n:'Stripe · Subscriptions', c:'2 dic (hasta las 7:38, hora de CDMX)', d:0, nota:'fechas convertidas a hora de CDMX', a:'Trials, inicios de prueba, motivo de cancelación, origen del MRR, cuotas y contado'},
+    {n:'Stripe · clientes', c:'12 nov (2,744 clientes)', d:20, a:'Correos y teléfonos para detectar reactivados y contactar pagos vencidos'},
+    {n:'Inversión del mes', c:'oct: $95,531 y nov: $99,784 (cerrados); dic: sin dato', d:0, a:'CAC'}
   ];
   var DOT = {g:'#1D9E75', y:'#EF9F27', r:'#DC2626'};
   var LBL = {g:'Bien', y:'Revisar', r:'Atención'};
@@ -1812,7 +1814,7 @@ var TRIALS_TIPO = {"months": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "
     return bad.length ? {s:'r', d:'No cuadra en: '+bad.join(', ')} : {s:'g', d:MRR_MOV.length+' meses: neto = suma de componentes y cada mes arranca donde cerró el anterior'};
   });
   add('Cohortes: los trials acumulados no superan al total', function() {
-    var bad = 0; function chk(arr, key) { arr.forEach(function(r){ var s = 0; for (var i = 1; i <= 11; i++) s += r['t'+i]; if (s > r[key] || Math.abs((r[key] ? s / r[key] * 100 : 0) - r.cr_acum) > 0.3) bad++; }); }
+    var bad = 0; function chk(arr, key) { arr.forEach(function(r){ var s = 0; for (var i = 1; i <= 12; i++) s += r['t'+i]; if (s > r[key] || Math.abs((r[key] ? s / r[key] * 100 : 0) - r.cr_acum) > 0.3) bad++; }); }
     chk(DATA.cohort, 'total_apro'); chk(DATA.cohort_tc, 'total_trial');
     return bad ? {s:'y', d:bad+' cohortes con diferencias'} : {s:'g', d:'Las '+(DATA.cohort.length+DATA.cohort_tc.length)+' cohortes son consistentes'};
   });
@@ -1839,6 +1841,8 @@ var TRIALS_TIPO = {"months": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "
 
   // 5) Alertas conocidas
   var ALERTAS = [
+    {s:'y', t:'Faltan los pagos del 29 y 30 de octubre en las bases cargadas', d:'Los archivos de pagos no traen esos dos días. Octubre ya está cerrado en el dashboard (no cambia); para detectar primeros pagos se usó además el snapshot del 26 nov.'},
+    {s:'y', t:'Pérdida de MRR de noviembre: la reconstrucción cubre cerca del 88%', d:'Stripe reporta $196K de pérdida y los contratos terminados en Subscriptions suman $172K a precio de lista. Falta el detalle por cliente de Stripe.'},
     {s:'y', t:'AC congelada al 3 de noviembre de 2026', d:'HubSpot es la fuente de aplicantes y aprobados desde el 4 de noviembre. El histórico de AC ya no se actualiza: el backlog de SQL antiguo y las cohortes anteriores a septiembre quedan como estaban el 3 de noviembre (se quitaron los SQL que ya iniciaron prueba según Stripe).'},
     {s:'r', t:'La pérdida de MRR de septiembre no se explica por completo', d:'Stripe reporta $336K y la reconstrucción cubre 61%. Falta el detalle por cliente de Stripe.'},
     {s:'y', t:'AC subcuenta los inicios de prueba frente a Stripe', d:'Septiembre: 93 en AC contra 160 en Stripe. El pipeline usa Stripe para trials y nuevos de pago.'},
