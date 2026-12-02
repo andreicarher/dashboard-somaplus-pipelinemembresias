@@ -1841,7 +1841,6 @@ var TRIALS_TIPO = {"months": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "
 
   // 5) Alertas conocidas
   var ALERTAS = [
-    {s:'y', t:'Faltan los pagos del 29 y 30 de octubre en las bases cargadas', d:'Los archivos de pagos no traen esos dos días. Octubre ya está cerrado en el dashboard (no cambia); para detectar primeros pagos se usó además el snapshot del 26 nov.'},
     {s:'y', t:'Pérdida de MRR de noviembre: la reconstrucción cubre cerca del 88%', d:'Stripe reporta $196K de pérdida y los contratos terminados en Subscriptions suman $172K a precio de lista. Falta el detalle por cliente de Stripe.'},
     {s:'y', t:'AC congelada al 3 de noviembre de 2026', d:'HubSpot es la fuente de aplicantes y aprobados desde el 4 de noviembre. El histórico de AC ya no se actualiza: el backlog de SQL antiguo y las cohortes anteriores a septiembre quedan como estaban el 3 de noviembre (se quitaron los SQL que ya iniciaron prueba según Stripe).'},
     {s:'r', t:'La pérdida de MRR de septiembre no se explica por completo', d:'Stripe reporta $336K y la reconstrucción cubre 61%. Falta el detalle por cliente de Stripe.'},
